@@ -1,0 +1,174 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #8 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 8
+ORIGINAL_TITLE: See Your Site as Your Visitors Do
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading center-heading-align">Website UX Insights</h2>
+<p>What if there was a way to see how people actually interact with your website? &nbsp;Where they scroll, where they click and where they move on your site? With our User Experience (UX) software, we can provide these exact insights to help grow your business.</p>
+<p>Once the UX Intelligence software is embedded in your site, we can capture real-time interactions and engagements by your website visitors. For desktop users, we track their mouse to see where people click and how they interact with your site, where they scroll and what pages they navigate to.</p>
+<p>We also capture these insights for mobile and tablet users. Here, we track feedback from the device to show us where the screen is tapped, how people zoom or scroll and where your user’s click, to see how intuitive your site design is on mobile devices.</p>
+<p>No matter what device is tracked, the software generates recordings and heatmaps to determine the experience that your visitors have.</p>
+<h3 class="page-mod-heading left-heading-align">Screen Recordings</h3>
+<p>We track your visitor’s mouse movements, clicks, scrolls, form interaction and more. Playback these recordings for analysis and make improvements to your customers experience.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">See how people use your site</li><li class="fifty-fifty-content-mod-block-ul-li">Playback recordings</li><li class="fifty-fifty-content-mod-block-ul-li">Analyze and improve results</li></ul>
+<h3 class="page-mod-heading left-heading-align">Heatmaps</h3>
+<p>Our UX intelligence software provides heatmaps for understanding where users click, move, scroll, what they pay attention to, and where they are geographically located.</p>
+<p>Easily track:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Clicks</li><li class="fifty-fifty-content-mod-block-ul-li">Movement</li><li class="fifty-fifty-content-mod-block-ul-li">Location</li></ul>
+<h3 class="page-mod-heading left-heading-align">Form Analytics</h3>
+<p>Our UX program provides insights on how your visitors interact with forms on your site. We measure drop-off, errors, user frustrations and more. Improve usability while increasing conversions with form analytics.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Track form interactions</li><li class="fifty-fifty-content-mod-block-ul-li">Measure drop-off</li><li class="fifty-fifty-content-mod-block-ul-li">Improve conversions</li></ul>
+<h3 class="page-mod-heading left-heading-align">Feedback Campaigns</h3>
+<p>Create interactive surveys to receive direct feedback from visitors on your site. Gain insights from your visitors to identify when they are having issues or need assistance.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Gain customer feedback</li><li class="fifty-fifty-content-mod-block-ul-li">Interactive surveys</li><li class="fifty-fifty-content-mod-block-ul-li">Hear directly from your customers</li></ul>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Is Your Site Running Hot or Cold?</h2>
+<p>Has your site been underperforming? Have you heard from customers that your website left them confused or wanting more information? Armed with the insights from UX Intelligence, you can take a targeted approach to improving your website.</p>
+<p>You also won’t have to decide on these changes alone. Included with UX Intelligence is a review with one of our sales engineers who have worked with hundreds of websites and can help you identify major and minor issues and establish a roadmap of&nbsp; solutions for you to consider.</p>
+<p>You wouldn’t do a home renovation or business remodel without a plan or blueprints, so why would you change your website without a plan? Let’s work together to deliver the best website experience possible for your visitors and customers.</p>
+<h3 style="text-align: center;">Tracking Success</h3>
+<p>When you work with our team, you’ll gain deeper insights. Using tools like Google Analytics and rank tracking, our search engine optimization experts can monitor the performance of your site tangibly, with concrete metrics to back it up. We can determine the impact of changes by comparing traffic, time on site and pages per visit – along with a host of other stats. This will provide you with a clear picture to determine how successful your website changes have been.</p>
+<p>Get the truth about how your visitors and customers use your website with UX Intelligence today.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #8. Do not repeat the prompt.

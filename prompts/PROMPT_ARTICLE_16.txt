@@ -1,0 +1,235 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #16 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 16
+ORIGINAL_TITLE: Grow Brand Awareness, Engagement & Traffic.
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE Social Strategy Session</h2>
+<h2 class="page-mod-heading">Results Driven Social Media Marketing</h2>
+<p>Facebook, X (Twitter), Instagram and many other&nbsp;social media channels&nbsp;are simply a part of daily life for millions—in fact, billions—of us. The ubiquitous use of&nbsp;Facebook&nbsp;extends to more than a quarter of the earth's population—that’s more than 2 billion&nbsp;active&nbsp;users.</p>
+<p>With such a far-reaching scope, it’s no wonder that these networks have become such a valuable tool for&nbsp;businesses. If you’re not posting on&nbsp;Facebook, trending on X (Twitter) or sharing pictures on Instagram, you're missing out on vital visibility for your&nbsp;business.</p>
+<p>Effective&nbsp;social media&nbsp;marketing&nbsp;is about much more than just posting and understanding proper optimization on&nbsp;social networks&nbsp;is a nuanced and delicate thing. What works for one brand may not be best for&nbsp;<em>your</em>&nbsp;brand—but that's where we can help.</p>
+<h3>What is Social Media Marketing?</h3>
+<p>Social media&nbsp;marketing&nbsp;is a digital method used by&nbsp;businesses&nbsp;to connect with&nbsp;customers, earn brand awareness, and easily promote services and products where&nbsp;users&nbsp;are spending most of their time: scrolling through their feeds. By being active on&nbsp;social media platforms&nbsp;like&nbsp;Facebook, Instagram, and Pinterest, you're making your&nbsp;business&nbsp;more approachable and accessible to a wider&nbsp;audience, while also maintaining a good&nbsp;social&nbsp;presence—a vital part of your digital success.</p>
+<p>Despite what you may think,&nbsp;social media&nbsp;marketing&nbsp;does not mean you have to be on every&nbsp;social&nbsp;network&nbsp;that exists. Like we said, it's all about what works for your brand. Thinking about the story you want to tell, your brand image, and where you think you can connect best with your&nbsp;target&nbsp;audience&nbsp;will help lead you to the&nbsp;social media platforms&nbsp;that make sense for your&nbsp;business—could be one, could be three! Whether you're treating it as a direct line to your support&nbsp;team, a lead generation tool, or everything in between, our&nbsp;social media&nbsp;marketing&nbsp;services&nbsp;can help you achieve your&nbsp;business goals.</p>
+<h3>Maximizing Your Social Presence</h3>
+<p>Social media plays an integral role in your digital marketing strategy, giving you full access to an untapped audience of billions of users. Social media marketing can be a powerful tool for businesses looking to find their fans and grow their brand. By leveraging a strong social presence, these major social platforms will give your brand the space you need to foster an online community, start real conversations, and build lasting relationships with your customers, followers, and prospects. Find success and drive engagement with a social media strategy that delivers results.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Attract Your Audience</h3>
+<p>What makes your&nbsp;customers&nbsp;tick? Targeting the right&nbsp;audience&nbsp;is a critical, but often overlooked phase of effective&nbsp;social media&nbsp;marketing. If you don’t know who your&nbsp;potential&nbsp;customers&nbsp;&nbsp;are, how can you reach them? Mainstreethost&nbsp;social media campaigns&nbsp;start by identifying and targeting the best&nbsp;audience&nbsp;for your brand.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Engage Your Audience</h3>
+<p>Social media&nbsp;users&nbsp;want to be engaged, which means they want to see intriguing and relevant&nbsp;posts&nbsp;that appeal to their interests. Our social media marketing team understands this need and works with you to make your brand effective at connecting with your audience through content creation and active engagement.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Grow Your Audience</h3>
+<p>Cultivating an audience online is more challenging than ever. With so many social media platforms, complicated algorithms and restricted exposure, it's difficult for business owners to find time to even be on social. Our social media management services will help you maintain your presence and grow your community.</p>
+<h2 class="h3 page-mod-heading">1,006% Return on Ad Spend</h2>
+<h2 class="page-mod-heading">Social Media Marketing Services</h2>
+<p>Combining best practices with modern tactics, our team has been able to develop an arsenal of social media marketing services to increase brand visibility and connect with your target audience. Offering new account setups, posting services, review generation and paid advertising options, our social media marketing agency can help spread brand awareness and drive engagement for your business.</p>
+<p>By consistently testing different methods and channels, we understand what gets results and what doesn't, allowing our&nbsp;team&nbsp;to create flexible social media strategies. Through targeted&nbsp;social media campaigns, dedicated&nbsp;management&nbsp;and intelligent content creation, we can boost your&nbsp;presence&nbsp;on the networks that matter most for your&nbsp;business. Our expertise paired with these effective&nbsp;social media&nbsp;marketing&nbsp;efforts will help develop a following of&nbsp;users&nbsp;who are interested in your company and what you have to offer.</p>
+<h3>It's More Than&nbsp;Social Media&nbsp;Management</h3>
+<p>Between posting content to please your fans and creating effective ads to please the algorithms, social media can be...&nbsp;<em>a lot</em>. And that's just scratching the surface.&nbsp;Social media&nbsp;marketing&nbsp;means listening to your followers, predicting new trends before they happen, and nurturing a vast&nbsp;online community&nbsp;of people who share a love for your brand.</p>
+<p>By partnering with our&nbsp;social media&nbsp;marketing&nbsp;agency, you are not only adding 25+ years of experience to your&nbsp;team, you are adding skilled and dedicated professionals that live and breathe&nbsp;social strategy.</p>
+<p>Our&nbsp;team&nbsp;of&nbsp;social media experts&nbsp;go beyond just managing your&nbsp;presence—we focus on creating more opportunities for your brand to cultivate support and grow online. Take a look at the&nbsp;social media platforms&nbsp;we work in and explore the various tactics that could become a part of your&nbsp;marketing&nbsp;strategy&nbsp;when you work with our&nbsp;team.</p>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading">Major Social Media Networks</h2>
+<p>Every&nbsp;social media&nbsp;network&nbsp;is unique, boasting specific features and benefits for&nbsp;businesses&nbsp;online. But the nuances of each can be tough to keep track of. Our&nbsp;social media&nbsp;marketing&nbsp;team&nbsp;has been in the trenches for years helping our clients navigate the intricacies of each platform and find the best opportunities for their&nbsp;business. Enlist a&nbsp;social media&nbsp;marketing agency that knows every&nbsp;network&nbsp;like the back of their hand and you'll see the difference it makes with your&nbsp;online&nbsp;presence. (Hint: It makes it pretty awesome!)</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Facebook</h3>
+<p>With 2.8 billion monthly users, Facebook maintains its position as the leading social media platform. Easily connect with your audience and promote your business with engaging content, boosted posts, and intelligent Facebook ads.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Instagram</h3>
+<p>Create a community of loyal followers and brand enthusiasts with engaging photos,&nbsp;videos, and Reels. As a&nbsp;business&nbsp;on Instagram, the platform will be working&nbsp;for&nbsp;you as it helps 83% of its&nbsp;users&nbsp;make the decision to buy a product or service.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">X (Twitter)</h3>
+<p>X's fast-paced environment makes it easy to get your message delivered quickly to a wide audience. This platform is perfect for followers to access customer support, connect with your business and see your brand personality.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">LinkedIn</h3>
+<p>Start building valuable relationships with&nbsp;business&nbsp;owners&nbsp;and top decision-makers on the most popular B2B&nbsp;network: LinkedIn. Through intelligent content and targeted ads, you can increase brand visibility in your&nbsp;target&nbsp;market.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">YouTube</h3>
+<p>As the second largest search engine in the world (behind Google), YouTube is a powerful tool for businesses, offering a vast platform to share content, boost your online presence and gain exposure for you products and services.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Pinterest</h3>
+<p>This unique platform is all about discovery and is perfect for businesses looking to grow their audience. Acting as more of a search engine, you can connect with users that are interested in your brand through eye-catching pins and intriguing ads.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Snapchat</h3>
+<p>Interact with your customers in a slightly more unconventional way with Snapchat Geofilters and ads. With the help of our social media team, we'll be able to create an effective campaign that connects with your audience and delivers results.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">GBP (GMB)</h3>
+<p>Every&nbsp;business&nbsp;knows how important Google Business Profile (formerly Google My Business) is to the visibility and reputation of a brand, providing key info to&nbsp;users&nbsp;right in the SERPs. Elevate your&nbsp;listing with&nbsp;posts&nbsp;optimized for success.</p>
+<h2 class="h4 page-mod-heading">Strengthen Your Social Game</h2>
+<h2 class="page-mod-heading center-heading-align">Social Media Growth Strategies</h2>
+<p>Over the years, we’ve been able to watch the world of social media expand and flourish alongside the ebbs and flows of&nbsp;user&nbsp;demand and technology. Built to encourage growth and connection, social media provides brands with a vast platform to strengthen their overall&nbsp;online&nbsp;presence&nbsp;and create a sense of community.</p>
+<p>At Mainstreethost, our&nbsp;social media&nbsp;marketing&nbsp;campaigns start with a purpose. A goal. To drive&nbsp;customers, connect with your&nbsp;audience&nbsp;and expand your reach.&nbsp;Our&nbsp;social media&nbsp;management&nbsp;covers all aspects of developing your&nbsp;social&nbsp;presence&nbsp;while helping to grow your&nbsp;business&nbsp;online.</p>
+<p>And because&nbsp;social media channels&nbsp;offer such a fast-paced environment, we stay agile in our approach, evolving tactics and strategies with every new trend, fleeting fad, and algorithm update.</p>
+<h3 class="page-mod-heading left-heading-align">Advertise to Your Exact Audience</h3>
+<p>Paid&nbsp;advertising&nbsp;campaigns on&nbsp;social networks&nbsp;offer distinct advantages compared to traditional pay-per-click (PPC) on traditional&nbsp;search&nbsp;engines.</p>
+<p>Social media&nbsp;advertising&nbsp;allows you to isolate people with specific jobs, skills, associations, age, gender, interests, hobbies, locations and much more.</p>
+<p>With&nbsp;social media&nbsp;advertising&nbsp;campaigns, you target the searcher, not the&nbsp;search&nbsp;term, allowing you to better target the specific&nbsp;audience&nbsp;that you want to reach.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Social Media Advertising</li><li class="fifty-fifty-content-mod-block-ul-li">Directly target your audience</li><li class="fifty-fifty-content-mod-block-ul-li">Drive sales</li></ul>
+<h3 class="page-mod-heading left-heading-align">Being Social is a Full Time Job</h3>
+<p>Social media&nbsp;posts&nbsp;are—by their nature—temporary. That means you need to&nbsp;post&nbsp;regularly to stay relevant and in your followers’ minds. However, social media posting is only part of the equation.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Professional social media posting</li><li class="fifty-fifty-content-mod-block-ul-li">Organic growth</li><li class="fifty-fifty-content-mod-block-ul-li">Engage your audience</li></ul>
+<h3 class="page-mod-heading left-heading-align">Boost(ing) Your Voice</h3>
+<p>On networks like&nbsp;Facebook, only a small portion of your followers will see what you share. That’s where options like boosted&nbsp;posts&nbsp;can play an important role. Promote high-quality content like&nbsp;videos,&nbsp;blog&nbsp;posts&nbsp;or photos from your&nbsp;business&nbsp;to increase their visibility to people who like your page.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Expand your reach</li><li class="fifty-fifty-content-mod-block-ul-li">Promote high-quality content</li><li class="fifty-fifty-content-mod-block-ul-li">Increase visibility</li></ul>
+<h3 class="page-mod-heading left-heading-align">Stay Active to Be Effective</h3>
+<p>Your&nbsp;business&nbsp;may be present on social media, but do you actually have a&nbsp;social media&nbsp;presence? With the help of our&nbsp;social media&nbsp;management&nbsp;experts, we can locate opportunities for growth, stay active on your&nbsp;accounts, and keep your brand engaged with your&nbsp;online community.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Social content creation</li><li class="fifty-fifty-content-mod-block-ul-li">Brand reputation management</li><li class="fifty-fifty-content-mod-block-ul-li">Flexible social media services</li></ul>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Sean Hudson</span><span class="testi-mod-quotee-title">Owner</span><span class="testi-mod-quotee-comp"><span>,</span> Eco Auto Glass LLC</span>
+					</p>
+<h2 class="page-mod-heading">Your Social Media Marketing Team</h2>
+<p>Your&nbsp;social&nbsp;presence&nbsp;is only as strong as the&nbsp;team&nbsp;working behind the scenes. At Mainstreethost, we have a highly-skilled&nbsp;social media&nbsp;management&nbsp;team&nbsp;ready to create a strategy that works best for your&nbsp;business.</p>
+<p>We take the time to learn about you, your brand and your goals so that we can be authentic and sincere when managing your social media profiles. Our team works with you to determine the most effective platforms in which we should focus our efforts, taking into consideration where the majority of your target audience spends their time and what networks complement your brand image and voice.</p>
+<p>We are well-versed in organic content creation and are skilled at building out marketing campaigns to maximize ROI. Our experience and passion for social has allowed us to develop some of the best social media marketing services for our clients. Strengthen your social presence and connect with your online community on a more personal level with the help of a dedicated social media services provider.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Social Strategies</h3>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Affordable Pricing</h3>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Social Media Experts</h3>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Adaptive Social Media Services</h2>
+<p>A strong&nbsp;social&nbsp;presence&nbsp;is vital in achieving digital success, but maintaining an active&nbsp;presence&nbsp;while also running your&nbsp;business&nbsp;is a big ask. Creating content, monitoring your competition, staying engaged with your community; the to-do list just keeps growing. But that’s where we come in—with a&nbsp;social media&nbsp;marketing&nbsp;services&nbsp;company in your corner, you can get back to what you do best, and we’ll take care of the rest.</p>
+<p>Let us help you find what truly resonates with your&nbsp;audience&nbsp;and keep you connected even on the busiest of days. Our&nbsp;social media&nbsp;team&nbsp;is skilled in the art of follower engagement, social listening, and relationship building. We’re ready to take your&nbsp;social media&nbsp;presence&nbsp;to the next level. Are you?</p>
+<h2 class="page-mod-heading ">Common Social Media Marketing Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">What social media platform should my business be on?</h3>
+<p class="faq-mod-answer" itemprop="text">When trying to figure out the most beneficial&nbsp;social media platforms&nbsp;for your&nbsp;business&nbsp;to be on, you have to first think about your&nbsp;target&nbsp;audience—where are they spending their time? On what platforms are they interacting the most with brands? Second, you have to think about your brand—does this platform fit my&nbsp;business' image and voice? If you're not entirely sure, our&nbsp;team&nbsp;of&nbsp;social media&nbsp;marketing&nbsp;experts will work with you to determine what platforms make sense for your&nbsp;business.</p>
+<h3 class="faq-mod-question" itemprop="name">What does the content creation process look like?</h3>
+<p class="faq-mod-answer" itemprop="text">Our&nbsp;social media&nbsp;team&nbsp;creates unique content that is exclusive to your&nbsp;business, highlighting products and services, while also encouraging engagement within your&nbsp;online community. You can be as hands-on or hands-off as you want, but communication will be key as we work together to ensure important details, events and promotions are shared at the appropriate times. We also try to incorporate any photos you take on the job and behind the scenes if it makes sense for your brand.</p>
+<h3 class="faq-mod-question" itemprop="name">What's the difference between a boosted post and an ad?</h3>
+<p class="faq-mod-answer" itemprop="text">Boosting a&nbsp;post&nbsp;on&nbsp;Facebook&nbsp;means applying money to a&nbsp;post&nbsp;that's already on your Page's timeline to better reach a chosen&nbsp;target&nbsp;audience. Once boosted, your&nbsp;post&nbsp;will show up as an ad in the&nbsp;audience's News Feed. Now, a&nbsp;Facebook&nbsp;ad&nbsp;created through Ads Manager offers more advanced customization with a variety of campaign objectives, ad placements, and targeting solutions to help you achieve your specific&nbsp;business&nbsp;goals. <a href="https://www.mainstreethost.com/social-media-advertising-services/">Check out our Social Media Advertising Services.</a></p>
+<h3 class="faq-mod-question" itemprop="name">Why should I work with a social media marketing agency?</h3>
+<p class="faq-mod-answer" itemprop="text">Working with a&nbsp;social media&nbsp;marketing&nbsp;agency offers years of experience and a&nbsp;team&nbsp;of dedicated social media professionals that you won't find anywhere else. While you focus on running your&nbsp;business, our focus will solely be on strategy and helping you grow your&nbsp;social&nbsp;presence. We have the specific skills, tools and expertise to help you navigate these platforms, connect with your&nbsp;audience&nbsp;and make a real impact on your overall digital success.</p>
+<h3 class="faq-mod-question" itemprop="name">How much do social media marketing services cost?</h3>
+<p class="faq-mod-answer" itemprop="text">Creating a&nbsp;business&nbsp;page or profile on any of the top&nbsp;social networks&nbsp;is completely free, but&nbsp;management, monitoring,&nbsp;social media content&nbsp;planning and design take a lot of time and energy. We have affordable&nbsp;marketing plans for every&nbsp;network&nbsp;that offer flexibility for you and your budget. If those don't fit quite right, our&nbsp;team&nbsp;of&nbsp;social media professionals&nbsp;can also build custom strategies tailored to your exact&nbsp;business&nbsp;needs.</p>
+<h3 class="faq-mod-question" itemprop="name">Do Facebook ads still work?</h3>
+<p class="faq-mod-answer" itemprop="text">Yes!&nbsp;Facebook&nbsp;Ads&nbsp;are a powerful tool for&nbsp;businesses&nbsp;and yes—they still work. Unfortunately, a lot of&nbsp;businesses tend to struggle with&nbsp;Facebook&nbsp;advertising&nbsp;and its intricate processes. But that's where we can help. Using our strategic approach to&nbsp;Facebook&nbsp;Ads, our&nbsp;social media&nbsp;team&nbsp;will work with you to define your core objectives and ideal&nbsp;audience, and build an effective ad campaign that delivers results for your&nbsp;business.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #16. Do not repeat the prompt.

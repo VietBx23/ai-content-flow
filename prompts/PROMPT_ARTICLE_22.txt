@@ -1,0 +1,168 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #22 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 22
+ORIGINAL_TITLE: Making Your Story, the Story
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading ">Blog Writing Services</h2>
+<p>Unlike traditional on-page copy, a business’ blog offers a distinctive way to share information and expertise with your clients and prospective customers.</p>
+<p>A professional blog can open a world of opportunities for your business, providing new content that can boost your overall optimization efforts, expand your reach, promote your products and help make your company more accessible to those who want to learn more about you.</p>
+<h3 style="text-align: center;">Telling Your Story</h3>
+<p>With a blog post, the story you’re telling can help explain the overall story of your business. Whether you’re a dog breeder discussing wintertime tips for pups or a carpenter pointing out warning signs of a termite invasion, the information you share is not only beneficial, but backs up your expertise.</p>
+<p>Writing with an eye for SEO, our content marketing experts tell stories that customers and potential shoppers are interested in, creating copy that is relevant, relatable and readable. Think of those as the three R’s of blogging – four if you add “rankable” (and our content team writes with that one in mind, too!).</p>
+<h2 class="page-mod-heading left-heading-align">Get Ahead of Trends</h2>
+<p>Many experts point to the increasing ubiquity of voice search devices as a sign that the future of search relies on native and natural language.</p>
+<p>Writing new blog material that provides answers to questions like “How can I remove stains from concrete?” or “When is the best time to plant bulbs?” can provide content that can rank for these fairly common questions people have and get you ahead of the curve. Such posts can answer typed searches, as well, and ultimately become a top-ranking page for searches from any device or method.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Traditional and voice search</li><li class="fifty-fifty-content-mod-block-ul-li">Answer common questions</li><li class="fifty-fifty-content-mod-block-ul-li">Fulfill your customers needs</li></ul>
+<h2 class="page-mod-heading left-heading-align">Shareable Blogs</h2>
+<p>When you create a blog post, you have a new piece of content to share with your website visitors, but you can also use it to invite people to the site. Sharing a post on social media allows you to promote your post to your followers offsite, and with boosting and other paid promotional options, you can ensure you’re found by those who engage with your brand.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Shareable content</li><li class="fifty-fifty-content-mod-block-ul-li">Social engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Reach your target customers</li></ul>
+<h2 class="page-mod-heading left-heading-align">Showcase Your Services</h2>
+<p>Blogs serve as a great way to highlight your products or services. A professional blog post can describe concepts, services or items you sell in more detail, which is great for difficult to understand products or services.</p>
+<p>Effective blogs can break down the benefits of your offerings, describe in detail and show the value of what you bring to the market for your customers. Using links help provide supporting facts and deep internal linking to take readers right to the pages and products that are relevant to your blog, you can also guide people through your buyer journey and into your sales funnel.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Highlight your products &amp; services</li><li class="fifty-fifty-content-mod-block-ul-li">Provide deep-insights</li><li class="fifty-fifty-content-mod-block-ul-li">Guide your users</li></ul>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading content-mod-heading ">Grow Your Site and Your Impact</h2>
+<p>Content rich blog posts can help give you more opportunities to appear in search results. Whether you prefer to blog on your own or are looking for a professional writer, our content marketing team offers everything from blog consultations to long-form, in-depth blog writing services.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #22. Do not repeat the prompt.

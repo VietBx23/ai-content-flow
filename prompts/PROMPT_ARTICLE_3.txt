@@ -1,0 +1,188 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #3 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 3
+ORIGINAL_TITLE: Fine-Tuned SEO
+Designed for Growth
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Chat with an SEO Consultant</h2>
+<h2 class="page-mod-heading center-heading-align">Technical SEO Services</h2>
+<p>Search engines have increasingly placed more emphasis—and higher rankings—on websites that offer high-quality, user-friendly experiences. That means it’s essential for today’s businesses to have a solid digital foundation. That solid foundation starts with technical SEO.</p>
+<p>Our technical team paves the way for digital marketing success. It’s not glamorous work, but just like every home needs a good foundation, every website needs a strong underlying basis of technical SEO. Turning attention to these fundamental details that boost a site’s performance is the key to helping your site rank above and beyond your competitors.</p>
+<p>Our technical SEO services cover a gamut of nerdy optimization efforts that get our SEOs excited. Our professional team understands the nuances of technical SEO that deliver the maximum results for your budget. With affordable SEO services that only Mainstreethost can deliver, trust our team to take your website to the next level.</p>
+<h3 class="page-mod-heading left-heading-align">Technical Site Audits</h3>
+<p>Gain insights on the performance of your website while identifying opportunities for improvement by digging into your website’s technical details. Our technical SEO team’s audits cover a host of vital checkpoints including:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Crawl analysis</li><li class="fifty-fifty-content-mod-block-ul-li">Robots.txt</li><li class="fifty-fifty-content-mod-block-ul-li">Mobile performance</li><li class="fifty-fifty-content-mod-block-ul-li">Crawl errors</li><li class="fifty-fifty-content-mod-block-ul-li">Duplicate content</li><li class="fifty-fifty-content-mod-block-ul-li">Image optimization</li><li class="fifty-fifty-content-mod-block-ul-li">Internal link structure</li><li class="fifty-fifty-content-mod-block-ul-li">Indexation</li><li class="fifty-fifty-content-mod-block-ul-li">Site architecture</li><li class="fifty-fifty-content-mod-block-ul-li">Accessibility</li><li class="fifty-fifty-content-mod-block-ul-li">Page speed</li><li class="fifty-fifty-content-mod-block-ul-li">Redirects</li><li class="fifty-fifty-content-mod-block-ul-li">XML sitemap</li><li class="fifty-fifty-content-mod-block-ul-li">Analytics</li></ul>
+<h3 class="page-mod-heading left-heading-align">Penalty Recovery</h3>
+<p>Whether you have been working with another agency that didn’t follow best practices, or you fell off the results page for unknown reasons, our experienced SEO team has diagnosed and successfully recovered the reputation of countless websites throughout the years.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Recover lost traffic</li><li class="fifty-fifty-content-mod-block-ul-li">Regain rankings</li><li class="fifty-fifty-content-mod-block-ul-li">Preserve your reputation</li></ul>
+<h3 class="page-mod-heading left-heading-align">Website Migration</h3>
+<p>Growing businesses often evolve to new website platforms, domain names, or transition to a secure browsing experience (HTTPS). The migration process presents a host of potential complications that can hinder your site’s performance and cause your site to lose traffic.</p>
+<p><strong><em>Proper execution of a site migration is critical to retain performance.</em></strong></p>
+<p>Our team of experienced technical SEO specialists have successfully migrated thousands of websites. Benefits of using our team for your migration include:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">SEO advantages</li><li class="fifty-fifty-content-mod-block-ul-li">Grow domain authority</li><li class="fifty-fifty-content-mod-block-ul-li">Search performance </li><li class="fifty-fifty-content-mod-block-ul-li">Grow mobile audience</li><li class="fifty-fifty-content-mod-block-ul-li">Increased engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Secure browsing (HTTPS)</li></ul>
+<h3 class="page-mod-heading left-heading-align">Speed Optimization</h3>
+<p>If your website loads like a William Shatner monologue, a speed tune-up can improve your search performance. Google has a history of rewarding websites that load quickly, particularly on mobile (AMP).</p>
+<p>Let our team run a speed test on your site to get the ball rolling.</p>
+<p>We’ll report back our findings and recommended steps to achieve maximum performance.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website speed is a confirmed ranking factor</li><li class="fifty-fifty-content-mod-block-ul-li">Improve Time to First Byte (TTFB)</li><li class="fifty-fifty-content-mod-block-ul-li">Decrease bounce rates</li></ul>
+<h3 class="page-mod-heading left-heading-align">Structured Data Markup</h3>
+<p>Implementing structured data vocabularies (schema.org) helps define content on your website to aid the search engines’ understanding of important information.</p>
+<p>By utilizing structured data markup code (JSON-LD) on your site, our technical SEO work can trigger enhanced search results. Enhanced search results lead to increased visibility and improved click-through rates for your business.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">SEO advantages</li><li class="fifty-fifty-content-mod-block-ul-li">Help Google understand your site</li><li class="fifty-fifty-content-mod-block-ul-li">SERP features</li></ul>
+<h3 class="page-mod-heading left-heading-align">Competitor Analysis</h3>
+<p>Our SEO team puts on our investigator hats and scopes out your competition. Using a host of SEO tools from our analysis tool belt, we dig deep into your competitors’ web presence.</p>
+<p>We gain insights on broad and niche competitors—both at the national and local levels—all while researching a myriad of checkpoints, including:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Keywords</li><li class="fifty-fifty-content-mod-block-ul-li">Rankings</li><li class="fifty-fifty-content-mod-block-ul-li">Technical profile</li><li class="fifty-fifty-content-mod-block-ul-li">Social media campaigns</li><li class="fifty-fifty-content-mod-block-ul-li">SEO &amp; PPC strategies</li><li class="fifty-fifty-content-mod-block-ul-li">Backlink profile</li></ul>
+<h3 class="page-mod-heading left-heading-align">Image Optimization</h3>
+<p>Users prefer a site with visuals: it makes content easier to digest, and—let’s face it—no one likes to stare at a big, daunting wall of text. (How quick can I hit the back button?!)</p>
+<p>However, if your images aren’t optimized, you’re not providing a great user experience. And we know Google doesn’t like that (they’re all about a positive user experience—and so are we!).</p>
+<p>Our SEO experts will take your images and optimize them for your users and Google’s enjoyment.</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Reduce load speed</li><li class="fifty-fifty-content-mod-block-ul-li">Added SEO value</li><li class="fifty-fifty-content-mod-block-ul-li">Promote visibility</li><li class="fifty-fifty-content-mod-block-ul-li">Web accessibility</li></ul>
+<h3 class="page-mod-heading left-heading-align">Backlink Analysis</h3>
+<p>Our backlink analysis provides a complete review of your backlink profile, identifying where links originate from and what pages they direct to. A complete backlink analysis uncovers link-building opportunities that serve as a starting point for an effective off-page search optimization strategy.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Remove harmful links</li><li class="fifty-fifty-content-mod-block-ul-li">Link-building opportunities</li><li class="fifty-fifty-content-mod-block-ul-li">Off-page SEO strategy </li></ul>
+<h3 class="page-mod-heading left-heading-align">Generative Engine Optimization (GEO)</h3>
+<p>As AI-driven search engines like Google Gemini and ChatGPT become increasingly influential in driving online visibility, <a href="https://www.mainstreethost.com/geo-services/"><span class="notion-enable-hover" data-token-index="1">Generative Engine Optimization (GEO)</span></a> has emerged as a crucial component of your overall marketing strategy. By leveraging GEO, you can ensure your content is not only optimized for traditional search but also for emerging AI-powered search platforms.<!-- notionvc: 7fabbe88-7d58-44fd-8ea7-261b31f2d26f --></p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Content Alignment for AI Models</li><li class="fifty-fifty-content-mod-block-ul-li">Enhanced Schema Implementation</li><li class="fifty-fifty-content-mod-block-ul-li">Prompt-Optimized Keywords</li></ul>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #3. Do not repeat the prompt.

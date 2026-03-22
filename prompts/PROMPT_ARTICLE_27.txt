@@ -1,0 +1,188 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #27 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 27
+ORIGINAL_TITLE: 13 Marketing Mishaps That Scare Your Prospects to Death  — Mainstreethost
+ORIGINAL_HTML: 
+<p>From outdated copy to clunky, non–user-friendly websites, marketing mishaps lurk everywhere. And while fall might be the season for ghosts and ghouls, the last thing you want to do is frighten away the very people you’re trying to attract.</p>
+<p>When someone knocks on your business’s proverbial door, they don’t want to be served tricks. If you fail to give customers what they’re looking for, don’t be surprised if they run off.&nbsp;</p>
+<p>The good news? No matter how dead your marketing feels, you can revive it! By eliminating spooky marketing tactics, you just might be able to score yourself some new customers and bring your online presence back to life. 🧟‍♂️</p>
+<h2 class="wp-block-heading" id="h-1-your-website-is-not-mobile-friendly">1. Your website is not mobile-friendly</h2>
+<p>Over <a href="https://www.tekrevol.com/blogs/mobile-device-website-traffic-statistics/#:~:text=According%20to%20StatCounter%20Global%20Stats%2C%20as%20of%20April%202025%2C%20mobile%20devices%20are%20driving%20about%2059.7%25%20of%20global%20website%20traffic." target="_blank" rel="noreferrer noopener">half of all global website traffic</a> comes from mobile devices, and a site that isn’t mobile-friendly can send prospects running in the other direction before they even explore your homepage.&nbsp;</p>
+<h2 class="wp-block-heading" id="h-2-your-website-is-not-secure-https">2. Your website is not secure (HTTPS)</h2>
+<p>Google has been pushing for an improved secure browsing experience for users for over 10 years… So, if your website is <em>still</em> not secure, that’s the real horror story! <a href="https://www.mainstreethost.com/blog/http-https-migration/" target="_blank" rel="noreferrer noopener">Check out our HTTPS checklist</a> for more information.</p>
+<h2 class="wp-block-heading" id="h-3-your-website-provides-a-poor-overall-user-experience">3. Your website provides a poor overall user experience</h2>
+<p>Even if your website looks great, it may not be performing the way you’d like it to. Go through your site as if <em>you</em> are the customer to experience it for yourself.</p>
+<p><a href="https://ecommercebonsai.com/ux-statistics/#:~:text=in%20this%20section.-,88%25%20of%20consumers%20are%20less%20likely%20to%20return%20to%20a%20site%20with%20bad%20UX.,-Out%20of%20all" target="_blank" rel="noreferrer noopener">88% of users are less likely to return to a site with a bad user experience</a>. If your website traps visitors in confusing navigations, dead-end links, or slow-loading pages, they’ll be just as lost and frustrated as you are—and more likely to abandon ship.</p>
+<h2 class="wp-block-heading" id="h-4-there-s-no-clear-purchase-path-on-your-website">4. There’s no clear purchase path on your website&nbsp;</h2>
+<p>A confusing purchase path isn’t just frustrating for customers—it’s downright frightening for your bottom line.&nbsp;</p>
+<p><a href="https://vwo.com/blog/cart-abandonment-statistics/#statistics-for-reasons-behind-abandoned-shopping-carts:~:text=90%25%20of%20shoppers%20say%20a%20smooth%20checkout%20is%20a%20make%2Dor%2Dbreak%20experience" target="_blank" rel="noreferrer noopener">90% of users say a smooth checkout experience will determine if they purchase or not</a>. If it’s not easy for someone to complete a purchase on your site, they’re far less likely to stick around to do it.</p>
+<h2 class="wp-block-heading" id="h-5-you-re-overwhelming-your-audience">5. You’re overwhelming your audience</h2>
+<p>There can be a fine line between clingy and consistent. If your audience is constantly hearing from you—whether it’s emails, calls, or texts—familiarity can quickly turn into fatigue. This oversaturation can lead to lower engagement rates as your messages blur together and lose their sense of urgency or value—or worse, <a href="https://www.constantcontact.com/blog/why-people-unsubscribe/#:~:text=69%25%20Too%20many%20emails%20from%20the%20business/organization" target="_blank" rel="noreferrer noopener">total unsubscription</a>.</p>
+<h2 class="wp-block-heading" id="h-6-your-social-media-presence-has-vanished-into-the-void">6.&nbsp;Your social media presence has vanished into the void</h2>
+<p>The one time people actually <em>want </em>an active presence is when it comes to a business online. And if you’re not active on social media specifically, consumers may eventually forget about your brand and are much less likely to purchase from you.&nbsp;</p>
+<p>Whether it’s company announcements, <a href="https://www.mainstreethost.com/blog/how-to-get-started-with-user-generated-content/" target="_blank" rel="noreferrer noopener">UGC</a>, or helpful tips, social media builds trust with consumers—in fact, <a href="https://sproutsocial.com/insights/social-media-marketing-strategy/#:~:text=78%25%20of%20consumers%20surveyed%20agree%20that%20a%20brand%E2%80%99s%20social%20media%20presence%20has%20a%20larger%20impact%20on%20whether%20or%20not%20they%20trust%20that%20brand." target="_blank" rel="noreferrer noopener">78% of consumers</a> state that a brand’s social media presence has a large effect on whether or not they trust the brand. So, if you’re not showing signs of life online, your brand may as well be six feet under.&nbsp;</p>
+<h2 class="wp-block-heading" id="h-7-your-website-isn-t-updated">7. Your website isn’t updated&nbsp;</h2>
+<p>A lot changes from year to year. How can a prospect trust that your website’s information is accurate if it looks (and acts) like an ancient relic? <a href="https://www.kinesisinc.com/the-truth-about-web-design/#:~:text=Great%20web%20design%20instills%20trust%20in%20your%20business.%20According%20to%20web%20credibility%20research%20from%20Stanford%2C%2075%25%20of%20users%20admit%20to%20making%20judgments%20about%20a%20company%E2%80%99s%20credibility%20based%20on%20their%20website%E2%80%99s%20design." target="_blank" rel="noreferrer noopener">75% of users admit to judging a company’s credibility</a> based on their website’s design. Not to mention that relevant and meaningful website updates are included in <a href="https://backlinko.com/google-ranking-factors" target="_blank" rel="noreferrer noopener">Google’s ranking factors</a>.&nbsp;</p>
+<p>So by not updating your website, you’re not only losing trust from prospects… you’re losing trust from search engines, too.</p>
+<h2 class="wp-block-heading" id="h-8-you-ve-ghosted-your-prospects-and-customers">8. You’ve ghosted your prospects and customers</h2>
+<p>Your customers shouldn’t need a Ouija board to get a response from you. <a href="https://sanguinesa.com/would-your-customers-stay-if-a-competitor-called-today/#:~:text=Customers%20can%20feel%20neglected%20if%20they%E2%80%99re%20not%20actively%20engaged%20by%20your%20company.%20According%20to%20Accenture%2C%2052%25%20of%20customers%20switched%20brands%20due%20to%20poor%20engagement." target="_blank" rel="noreferrer noopener">Over half of customers will switch to a competitor</a> if they feel neglected by a company.&nbsp;</p>
+<p>If a customer is reaching out to you, whether for a good or bad reason, a lack of response will give them (and others) a negative perception of your business.</p>
+<h2 class="wp-block-heading" id="h-9-your-approach-is-generic">9. Your approach is generic</h2>
+<p>People notice when they’re being spoken to directly. They also notice when they’re not.&nbsp;</p>
+<p>71% of consumers <a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/unlocking-the-next-frontier-of-personalized-marketing#:~:text=71%20percent%20of%20consumers%20expected%20companies%20to%20deliver%20personalized%20interactions%2C%20and%2076%20percent%20got%20frustrated%20when%20it%20didn%E2%80%99t%20happen" target="_blank" rel="noreferrer noopener">expect personalization</a>… and 76% get frustrated when they <em>don’t </em>get it. Treating every visitor the same, sending one-size-fits-all messages, or neglecting behavior-based targeting makes your brand feel like background noise rather than a potential meaningful connection—personalization is key.</p>
+<p>Tip: <a href="https://www.mainstreethost.com/blog/creating-buyer-personas-for-better-marketing/" target="_blank" rel="noreferrer noopener">Try creating buyer personas</a> to improve your targeting and messaging!</p>
+<h2 class="wp-block-heading" id="h-10-your-landing-pages-have-too-many-options">10. Your landing pages have too many options</h2>
+<p>Having too many choices can make your landing page feel like a labyrinth. When a page offers too many paths forward, visitors hesitate, question, and <a href="https://www.klientboost.com/landing-pages/landing-page-statistics/#:~:text=48%25%20of%20landing%20pages%20contain%20more%20than%20one%20offer%2C%20but%20including%20more%20than%20one%20offer%20can%20decrease%20conversion%20rates%20by%20266%25." target="_blank" rel="noreferrer noopener">often leave without choosing a path at all</a>. Eliminate distraction by giving your prospects one goal to complete on each landing page.</p>
+<h2 class="wp-block-heading" id="h-11-you-fail-to-deliver-a-clear-message">11. You fail to deliver a clear message</h2>
+<p>Your brand shouldn’t be a mystery. If a prospect visits your website and has no idea what your business is, what you do, and why you’re better than a competitor, they’re not going to look for clues.<strong> </strong>If the information prospects need is hidden, <a href="https://www.forbes.com/advisor/business/software/website-statistics/#:~:text=24.%2061%25%20say%20that%20if%20they%20don%E2%80%99t%20find%20what%20they%E2%80%99re%20looking%20for%20within%20about%20five%20seconds%2C%20they%E2%80%99ll%20go%20to%20another%20site" target="_blank" rel="noreferrer noopener">61% of consumers will search for a competitor</a> with a more direct message.</p>
+<h2 class="wp-block-heading" id="h-12-you-re-stuck-in-the-past">12. You’re stuck in the past</h2>
+<p>Clinging to outdated strategies can make your marketing feel stale, even if your brand isn’t. If your competitors are adapting while you’re repeating the same playbook, it doesn’t take long before your relevance—and effectiveness—begins to fade.</p>
+<h2 class="wp-block-heading" id="h-13-you-have-more-bad-reviews-than-good">13. You have more bad reviews than good</h2>
+<p>Nothing <a href="https://www.brightlocal.com/research/local-consumer-review-survey/#:~:text=In%20the%20Local%20Business%20Discovery%20and%20Trust%20Report%202023%2C%20we%20found%20that%2063%25%20of%20consumers%20would%20lose%20trust%20in%20a%20business%20after%20seeing%20mostly%20negative%20written%20reviews." target="_blank" rel="noreferrer noopener">chills a prospect faster</a> than a page full of poor reviews. If the first thing they see is a trail of consistently unhappy customers, you’ll have to work twice as hard to earn their trust—and sometimes, no amount of charm can raise <em>that </em>from the dead.</p>
+<h2 class="wp-block-heading" id="h-don-t-let-these-mistakes-haunt-you">Don’t let these mistakes haunt you&nbsp;</h2>
+<p>If you find that you relate to more than a few of these, don’t worry. By focusing on building trust, improving customer experience, and fostering meaningful connections, you can clear out the cobwebs and build a brand experience that feels warm and welcoming—and maybe score yourself some glowing online reviews! 😉</p>
+<p>It’s well worth the time and money to really understand prospective and current customers. When you prioritize their overall experience, you can say bye-bye to fright, and hello to delight.&nbsp;</p>
+<p>So, take a moment to look at your current approach.&nbsp;</p>
+<p>Where can you build more trust, ease, and connection? When you prioritize that, the only horrors you’ll face will be from scary movies, not scary marketing.&nbsp;</p>
+<p class="single-tags"><span class="tags-title">Topics In This Post:</span> <a href="https://www.mainstreethost.com/blog/tag/inbound-marketing/" rel="tag">Inbound Marketing</a> <a href="https://www.mainstreethost.com/blog/tag/user-experience/" rel="tag">User Experience</a></p>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #27. Do not repeat the prompt.

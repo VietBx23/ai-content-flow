@@ -1,0 +1,195 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #10 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 10
+ORIGINAL_TITLE: Our Work.
+ORIGINAL_HTML: 
+<h2 class="page-mod-heading center-heading-align">Web Design Portfolio</h2>
+<p>Our in-house team provides superior web design services that deliver results. And our goal is to collaborate with your business to create a memorable website that helps you achieve your goals. We have over two decades of web design experience, allowing us to produce successful websites that look great on every device and implement modern web design practices that facilitate growth for your business.</p>
+<p>We develop WordPress websites and eCommerce solutions while maintaining a focus on user experience, responsive design, creativity and growth. So, if you’re just getting started and need a simple website to get your business online, or you’re a seasoned vet that requires a more sophisticated eCommerce solution, our web design &amp; development team can help bring your vision to life.</p>
+<h3 class="page-mod-heading left-heading-align">800 Maple</h3>
+<p>800 Maple is a fine dining restaurant and bar located in Williamsville, NY. Serving up the best in prime steaks, chops and fresh seafood, 800 Maple offers a casual, contemporary setting for dinner, late-night cocktails, banquets, office parties and brunch.</p>
+<p>Our team created an engaging website that allows patrons to easily make a reservation online. We also designed a menu that showcases their wonderful dishes and bar menu.</p>
+<p>Services provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li><li class="fifty-fifty-content-mod-block-ul-li">PowerListings</li></ul>
+<h3 class="page-mod-heading left-heading-align">Buffalo Niagara Hospitalists</h3>
+<p>Buffalo Niagara Hospitalists provides compassionate care to patients throughout Western New York. They needed a way to strengthen their online presence and get their services, resources and brand message the attention they deserve.</p>
+<p>Our team designed a clean and professional website to perfectly represent the Buffalo Niagara Hospitalists team and the value they offer to their patients. The layout of information, services, and providers makes it easy for users to find exactly what they need.</p>
+<p>Services provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li><li class="fifty-fifty-content-mod-block-ul-li">PowerListings</li><li class="fifty-fifty-content-mod-block-ul-li">SEO</li></ul>
+<h3 class="page-mod-heading left-heading-align">Schutte Hammermill</h3>
+<p><span style="font-weight: 400;">Schutte Hammermill is a Buffalo-based industrial size reduction company. As a leader in their industry, their high-quality products have become well-known across the world and they were looking to improve their website. We had the opportunity to collaborate with their in-house marketing team for this project. It was important to ensure that the design stayed true to the Schutte Hammermill brand and delivered their message of excellence loud and clear.</span></p>
+<p><span style="font-weight: 400;">Recognizing that this is a niche industry, our team built a website that seasoned professionals and newcomers alike can navigate. From parts and applications to resources and case studies, this site was going to have to be complex, but very easy to navigate.</span></p>
+<p>Services provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li></ul>
+<h3 class="page-mod-heading left-heading-align">Just Pizza</h3>
+<p><span style="font-weight: 400;">Opening in 1992, Just Pizza &amp; Wing Co. is a full-service pizzeria in Western New York. They’ve expanded&nbsp; their franchise to 9 locations with over 75 varieties of pizza and have created over 25 delicious chicken wing sauces.</span> <span style="font-weight: 400;">Prior to working with Mainstreethost, Just Pizza was not happy with their online presence. </span></p>
+<p><span style="font-weight: 400;">After determining their goals, we decided that a new website was eminent. They needed a tasteful website that showcased their size, pizza choices, wing sauces and most importantly, the ability to order direct from the website.</span></p>
+<p>Services provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Online Ordering</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li><li class="fifty-fifty-content-mod-block-ul-li">Social Media Marketing</li></ul>
+<h3 class="page-mod-heading left-heading-align">Visual Event Films</h3>
+<p><span style="font-weight: 400;">Visual Event Films specializes in wedding videography that captures every detail of someone’s magical day. When they came to us, they were seeking a site that could represent their passion while also showcasing their stunning work—and our team was up for the challenge.</span></p>
+<p><span style="font-weight: 400;">Focusing on a sleek design with a clear layout, we created a site that perfectly aligns with their brand and aesthetics. With unique videos and photos on each page, each click is a glimpse into their impeccable skills and services they offer.</span></p>
+<p>Services provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">SEO</li></ul>
+<h3 class="page-mod-heading left-heading-align">Siena Restaurant</h3>
+<p><span style="font-weight: 400;">Located in Buffalo, NY, Siena Restaurant offers an unparalleled Italian fine dining experience. And the owners decided it was time for their website to reflect exactly that. Wanting to showcase their high-quality service and attention to detail, we decided a new website was in order.</span></p>
+<p><span style="font-weight: 400;">Our team got to work, creating a simple and elegant website that showcases the authentic Italian cuisine and fine dining experience Siena Restaurant offers.</span></p>
+<p>Services Provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li><li class="fifty-fifty-content-mod-block-ul-li">PowerListings for Food</li></ul>
+<h3 class="page-mod-heading left-heading-align">A Dream Come True Villa</h3>
+<p><span style="font-weight: 400;">A Dream Come True Villa is a luxurious, private, 5-star oceanfront villa in the British Virgin Islands. They really wanted their audience to know that they could </span><i><span style="font-weight: 400;">escape the ordinary</span></i><span style="font-weight: 400;"> when they come stay with them.</span></p>
+<p><span style="font-weight: 400;">Our web design team’s main focus was showcasing the villa’s beauty while providing essential information for guests. Featuring immersive imagery and thoughtfully organized content, the site allows visitors to explore the villa and its award-winning amenities from anywhere in the world. And we included staff biographies and transparent pricing to establish comfortability and trust for their potential guests.</span></p>
+<p>Services Provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">SEO</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li></ul>
+<h3 class="page-mod-heading left-heading-align">Holiday Farms LLC</h3>
+<p><span style="font-weight: 400;">Holiday Farms provides everything needed to transform your yard into something beautiful. Since they offer multiple forms of greenery in addition to their landscaping services, we focused on creating a site that was straightforward and informative without the design becoming too overwhelming for the user.</span></p>
+<p><span style="font-weight: 400;">The combination of the earth-tone color scheme with a clean layout provides a perfect complement to the featured images of their various offerings/products. This site ensures that guests can easily view all their trees and plants and know how to contact Holiday Farms for anything they need help with.</span></p>
+<p>Services Provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">SEO</li><li class="fifty-fifty-content-mod-block-ul-li">PowerListings</li></ul>
+<h3 class="page-mod-heading left-heading-align">Genesee Dental</h3>
+<p><span style="font-weight: 400;">Genesee Dental is a dental practice that handles everything from routine exams to dental implants. With their strong focus on creating a warm and welcoming environment for their patients, they needed a website that helped clients feel informed, prepared, and secure.</span></p>
+<p><span style="font-weight: 400;">Our team planned to develop an intuitive, user-friendly website for them. Whether it’s a prospect looking for a new dentist or a returning patient ready to schedule their next appointment, Genesee Dental’s new website makes it easy to find everything a person could need.</span></p>
+<p>Services Provided:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Website Design</li><li class="fifty-fifty-content-mod-block-ul-li">Web Hosting</li><li class="fifty-fifty-content-mod-block-ul-li">PowerListings</li><li class="fifty-fifty-content-mod-block-ul-li">Accessibility Monitoring</li><li class="fifty-fifty-content-mod-block-ul-li">Google Business Profile Posting</li><li class="fifty-fifty-content-mod-block-ul-li">PPC</li><li class="fifty-fifty-content-mod-block-ul-li">SEO</li><li class="fifty-fifty-content-mod-block-ul-li">Blogging </li></ul>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #10. Do not repeat the prompt.

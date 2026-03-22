@@ -1,0 +1,216 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #17 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 17
+ORIGINAL_TITLE: Target Your Audience
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading center-heading-align">Social Media Advertising Services</h2>
+<p>Paid social media advertising campaigns provide unique advantages compared to traditional pay-per-click (PPC) options on Google.</p>
+<p>A paid LinkedIn campaign can target people with specific titles, who have specific skills listed, or who have associations with a particular school, company or organization. Facebook offers a full spectrum of options as well, allowing you to target specific geographic areas, age ranges,&nbsp; gender groups, people with a particular interest and much more.</p>
+<p>Social media advertising allows you to <strong>target the searcher, not the search term</strong>, opening pathways to expand your audience in an entirely new way.</p>
+<h3>Why Social Media Advertising?</h3>
+<p>There is no better way to expand your reach and grow your community than with the vast, untapped audience that social media provides—over 5.2 billion people worldwide to be exact.</p>
+<p>And as social media usage continues to dominate the digital space, getting your business to stand out from the competition is key.</p>
+<p>With a strong social media advertising strategy, you can utilize extensive targeting options and ad formats to begin to reach new customers beyond your follower count, better understand your audience, and achieve more of your marketing and business goals.</p>
+<p>But advertising campaigns can be intricate and become very overwhelming—fast.</p>
+<p>By working with an experienced social media advertising agency, a team of paid ad experts will be in your corner, helping you to navigate the somewhat treacherous ins and outs of the process to achieve your goals and get the most out of your budget.</p>
+<h3 class="page-mod-heading left-heading-align">Connect with Customers</h3>
+<p>Our social media advertising team is skilled at designing, creating and executing ad campaigns across a host of social media platforms. We understand the advertising best practices required on major social media platforms and are proficient at driving results for our customers.</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Facebook</li><li class="fifty-fifty-content-mod-block-ul-li">Instagram</li><li class="fifty-fifty-content-mod-block-ul-li">X (Twitter)</li><li class="fifty-fifty-content-mod-block-ul-li">Snapchat</li><li class="fifty-fifty-content-mod-block-ul-li">Linkedin</li><li class="fifty-fifty-content-mod-block-ul-li">Pinterest</li></ul>
+<h3 class="page-mod-heading left-heading-align">Social Analytics </h3>
+<p>With Mainstreethost you capture the power of social media analytics. Our social media advertising team is focused on ad performance, tweaking and adjusting your campaigns based on the data we collect. Our team provides in-depth reporting so you can understand exactly how effective your social media advertising campaigns are running.</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Measure engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Track success</li><li class="fifty-fifty-content-mod-block-ul-li">Grow conversions </li><li class="fifty-fifty-content-mod-block-ul-li">Analyze results </li><li class="fifty-fifty-content-mod-block-ul-li">Customer insights</li><li class="fifty-fifty-content-mod-block-ul-li">Campaign performance</li></ul>
+<h3 class="page-mod-heading left-heading-align">Quick Exposure, Fast Results</h3>
+<p>Reach your audience instantly. Social media advertising allows you to boost conversions, gain followers, promote awareness, increase engagement and drive traffic to your website immediately. You control the reach your ad campaigns experience.</p>
+<p>Grow Your:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Traffic</li><li class="fifty-fifty-content-mod-block-ul-li">Awareness</li><li class="fifty-fifty-content-mod-block-ul-li">Engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Followers</li><li class="fifty-fifty-content-mod-block-ul-li">Conversions</li><li class="fifty-fifty-content-mod-block-ul-li">Influence</li></ul>
+<h2 class="h3 page-mod-heading">143% Increase in Social Conversions</h2>
+<h2 class="page-mod-heading">Social Media Advertising Platforms</h2>
+<p>Social advertising was only a mere vision until 2006 when Facebook secured its first ad deal—YouTube coming in at a close second with its ads in 2007. But now? Businesses have the opportunity to advertise on a plethora of social platforms, giving their products and services the limelight they deserve.</p>
+<p>Our team works with all the major social media platforms—each with their own forms of targeting, objectives, and management to help you create ad campaigns that work for your business and goals.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Facebook Ads</h3>
+<p>Increase brand awareness, drive traffic or generate sales with Facebook Advertising. This platform offers a wildly diverse user base, spanning across many demographics and making it the perfect space to start your advertising journey.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Instagram Ads</h3>
+<p>Also falling under the Meta umbrella, Instagram Advertising offers an impressive potential reach of ads to businesses. With a variety of different ad formats and detailed targeting options, there is plenty of opportunity to find success on Instagram.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">X (Twitter) Ads</h3>
+<p>X (formerly Twitter) has continued to be one of the most popular social media channels since its inception in 2006. Work with our social media team to promote Posts and create objective-based ads to reach your ideal audience.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">LinkedIn Ads</h3>
+<p>Reach top executives and business professionals through effective LinkedIn Advertising. We will help you create intelligent B2B advertising campaigns that connect you with a new, corporate audience and supports your products or services.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Pinterest</h3>
+<p>Promoted Pins, aka Pinterest Ads, offer a simple and effective way to get your brand in front of a wider audience. As a highly visual platform where you can buy directly from within the app, Pinterest Advertising has become essential to social commerce success.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Snapchat Ads</h3>
+<p>Snapchat Advertising with Sponsored Lenses or Story Ads, are a great way to connect with your audience in a non-traditional way. We can create a campaign that boosts your online exposure and gets users interacting directly with your brand.</p>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading">Gain Control. Gain Conversions.</h2>
+<p>Social media advertising garners more control by reaching your desired audience with a message designed to inspire action.  With a paid social media advertising campaign from Mainstreethost– you open up a whole new way to reach your audience. </p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Audience</h3>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Target by age</li><li class="multi-col-mod-block-ul-li">Isolate users by Location</li><li class="multi-col-mod-block-ul-li">Find customers by income level</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Interests</h3>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Locate people by their activities</li><li class="multi-col-mod-block-ul-li">Find users with particular skills</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Behavior</h3>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Advertise by purchases made</li><li class="multi-col-mod-block-ul-li">Target by device usage</li><li class="multi-col-mod-block-ul-li">Connections to your company</li><li class="multi-col-mod-block-ul-li">People who visited your website or page</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Lists</h3>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Target a known group of people</li><li class="multi-col-mod-block-ul-li">Reach a new audience similar to one your customers care about</li></ul>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Social Media Advertising Agency</h2>
+<p>New network emerges? User demands increase? Data policies update? The social advertising game is always evolving. That’s why we created a comprehensive solution to social media ad management that is extremely flexible and built to adapt.</p>
+<p>And we have a social media marketing team ready to put in the work. Over the years, we have been able to help businesses like yours refine their advertising strategy and build effective social media campaigns that deliver results. Our passion for social and dedication to our craft is what sets us apart from other social media advertising companies. Because social media success is achieved when 1. you have a great business (check!), and 2. you have a great ad management team working behind the scenes.</p>
+<p>It’s time to level up your social media presence—let our team guide you to success with a social media advertising strategy that works for your business.</p>
+<h2 class="page-mod-heading ">Common Social Media Advertising Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">Why invest in Social Media Advertising?</h3>
+<p class="faq-mod-answer" itemprop="text">Being present on social media is important, connecting you to a community of loyal followers and opening the door for new, potential customers to discover your brand. But if you want to have more control of your success on social media and ensure that you are reaching the right audience and actually garnering attention, then social media advertising should be a part of your digital marketing strategy. Social media algorithms can be tricky—paid ads can make it so that your brand receives the exposure it deserves.</p>
+<h3 class="faq-mod-question" itemprop="name">What social media platform should my business advertise on?</h3>
+<p class="faq-mod-answer" itemprop="text">Each social network offers different advertising potential and you may find that multiple could make sense for your business. So before you start creating paid social ads just about everywhere, first ask, “what are my goals?” and “where is my ideal customer spending their time?” By defining your goals, locating your audience, and researching the various networks, you can better understand which social media channels will prove most effective. Our team is well-versed in the nuances of each platform and can help point you in the right direction, too.</p>
+<h3 class="faq-mod-question" itemprop="name">Will I be responsible for creating the social media ads?</h3>
+<p class="faq-mod-answer" itemprop="text">When it comes to social media ads management, our team takes care of it all. We talk through the ad strategy with you, going over goals and objectives, targeting metrics and important details about your overall brand. We may need a few assets from you in order to accurately showcase your products or services, and then we will create high-quality, attractive content and ad copy for your social media campaign.</p>
+<h3 class="faq-mod-question" itemprop="name">How much will social media advertising cost?</h3>
+<p class="faq-mod-answer" itemprop="text">There are many factors that go into the cost of social media advertising, but it is notorious for being the most cost-effective form of paid ads. The industry you’re operating in, type of audience you’re targeting and even the time of year can majorly impact your campaign cost. Our team is skilled in handling the changing tides of the social media advertising space and know exactly how to adapt to ensure you stay within your budget and continue seeing results. </p>
+<h3 class="faq-mod-question" itemprop="name">How does social media advertising help my digital marketing efforts?</h3>
+<p class="faq-mod-answer" itemprop="text">By investing in social media advertising, you are supporting and strengthening your overall digital marketing strategy. Paid social ads not only give you elite access to an untapped audience, they can earn you visibility, leads, and sales.</p>
+<h3 class="faq-mod-question" itemprop="name">How will you choose my target audience?</h3>
+<p class="faq-mod-answer" itemprop="text">When choosing the target audience for social media ads, we typically start with you—we want to understand your ideal customer and who you want to be reaching with these efforts. Then we will analyze that initial info and proceed to target based on all the factors that could apply: demographics, geography, behavior, interests, etc.</p>
+<h3 class="faq-mod-question" itemprop="name">How will I know that my paid ads are working?</h3>
+<p class="faq-mod-answer" itemprop="text">Depending on the objective of your campaign, we would look at a few different success metrics. If the goal for your social media ads is to increase sales, then we would look at the social referral traffic and conversions. If your goal is building brand awareness, we would look at results like impressions, reach, and engagement. We’ll keep you updated on progress throughout your ad campaign, but you’ll also have full access to check in on your ads at any time!</p>
+<h3 class="faq-mod-question" itemprop="name">How does social media advertising affect sales?</h3>
+<p class="faq-mod-answer" itemprop="text">It’s no secret that social media has made a huge impact on the buyer’s journey throughout the years. We’re now at a point where over 50% of social media users utilize these platforms to conduct research before they buy, and over 70% are more likely to purchase based on social media referrals. By investing in social advertising, you can effectively target the users that are in the market for what you have to offer, build brand recognition on a larger-scale and increase your sales at a lower cost.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #17. Do not repeat the prompt.

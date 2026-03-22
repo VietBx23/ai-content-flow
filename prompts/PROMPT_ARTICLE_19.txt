@@ -1,0 +1,204 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #19 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 19
+ORIGINAL_TITLE: Social Media Packages
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Social Media, Simplified.</h2>
+<p>Freedom, flexibility and growth – The cornerstones of modern social media marketing services. Our evolved social media marketing packages give you the freedom and flexibility to adapt to the changing tides of the social media world. Whether you are looking to grow your audience on Facebook, generate leads on LinkedIn, or sell products on Pinterest, our social media experts have years of experience exceeding goals for our clients.</p>
+<p>With years of experience under our belt, we have been able to work with so many businesses across a diverse range of industries, building brand awareness with high-quality posts and effective ad campaigns.</p>
+<p>And we understand that you know your business best, but social media marketing can be a lot to tackle on your own as a business owner. That’s why we’ll work together to develop your brand’s voice, locate your target audience and create a comprehensive strategy for the social media platforms that make the most sense for your business.</p>
+<p>Let our team help you find the social media package that complements your goals and budget.</p>
+<h2 class="page-mod-heading">Social Media Marketing Packages</h2>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Susi Sinay</span><span class="testi-mod-quotee-title">Owner</span><span class="testi-mod-quotee-comp"><span>,</span> Yellowstone Safari Co.</span>
+					</p>
+<h2 class="page-mod-heading center-heading-align">Social Media Marketing Strategies</h2>
+<p>Having a social media presence is an essential part of your business. Harnessing the power of social media marketing provides a proven strategy for engaging your audience, tapping into new markets and growing your business. When looking for a social media marketing company, you have plenty of options. Our agency has a history of creating highly targeted, effective social media campaigns that deliver results. We believe in developing flexible social media campaigns that are focused on results. This means defining your businesses goals then creating a strategy to help you get there. Our flexibility allows our team to adapt our tactics, enhancing your social campaigns.</p>
+<h2 class="page-mod-heading left-heading-align">Increase Conversions</h2>
+<p>Maximize your social media marketing for bottom line growth. Are you selling online? Social media marketing is an effective method of getting your goods &amp; services in front of potential customers. Whether that’s targeting ads, demonstrating social proof, promoting user-generated content (UGC) or addressing customers questions. Utilizing our experience, research and industry expertise, our team strategically targets your audience on social networks to drive conversions. Driving conversions, the social way:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Social advertising</li><li class="fifty-fifty-content-mod-block-ul-li">Social proof</li><li class="fifty-fifty-content-mod-block-ul-li">User-generated content (UGC)</li><li class="fifty-fifty-content-mod-block-ul-li">Addressing fears</li><li class="fifty-fifty-content-mod-block-ul-li">Content creation</li><li class="fifty-fifty-content-mod-block-ul-li">Landing page optimization</li></ul>
+<h2 class="page-mod-heading left-heading-align">Brand Awareness</h2>
+<p>Getting your name known to the masses is a daunting responsibility. Being ‘top of mind’ within your target market is a proven strategy for sustained growth. Brand awareness is purely the extent to which your target market is familiar with your brands products or services. Social media marketing offers an inbound method of promoting your brand through thoughtful posts, engaging with your audience and the delivery of a consistent brand image. Our social media marketing brand awareness campaigns have helped businesses increase:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Customer loyalty</li><li class="fifty-fifty-content-mod-block-ul-li">Followers</li><li class="fifty-fifty-content-mod-block-ul-li">Engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Word-of-mouth marketing</li><li class="fifty-fifty-content-mod-block-ul-li">Top-of-mind awareness</li><li class="fifty-fifty-content-mod-block-ul-li">Brand equity</li></ul>
+<h2 class="page-mod-heading left-heading-align">Drive Traffic</h2>
+<p>Driving traffic to your website is a tricky task. Creating a presence that inspires action takes planning and social media marketing expertise. Increasing traffic from social media is all about engaging your audience while building relationships on each network. Understanding the nuances of every network can be a little exhausting but knowing how to create and promote content your audience will want to share is where our team excels. We drive social traffic to your website by creating:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Shareable content</li><li class="fifty-fifty-content-mod-block-ul-li">Inspiring visuals</li><li class="fifty-fifty-content-mod-block-ul-li">SEO minded social</li><li class="fifty-fifty-content-mod-block-ul-li">Audience engagement</li><li class="fifty-fifty-content-mod-block-ul-li">Amplified content</li><li class="fifty-fifty-content-mod-block-ul-li">Social promotion</li></ul>
+<h2 class="page-mod-heading left-heading-align">Customer Service (Social Care)</h2>
+<p>Social care, a social approach to creating a seamless customer experience. Modern customer service teams understand the value of providing support on social networks to quickly identify issues and answer questions. A multi-channel customer support approach is no longer a luxury but expected among consumers. Our team is here to help, whether you’re new to social care, or need to take your platform to the next level. Social care platforms offer:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Social media audits</li><li class="fifty-fifty-content-mod-block-ul-li">Tracking</li><li class="fifty-fifty-content-mod-block-ul-li">Monitoring systems</li><li class="fifty-fifty-content-mod-block-ul-li">Social listening</li><li class="fifty-fifty-content-mod-block-ul-li">Responses</li><li class="fifty-fifty-content-mod-block-ul-li">Guidelines</li></ul>
+<h2 class="page-mod-heading left-heading-align">Fresh on the Scene</h2>
+<p>Social media marketing requires a combination of strategy and creativity to be effective. Knowing where to start can be quite overwhelming. Understanding which networks your customers are on, generating quality content and engaging with your target audience on a consistent basis are just a few of the efforts required to manage successful social campaigns. Our team of social media marketers will help you hit the ground running with:</p>
+<ul class="fifty-fifty-content-mod-block-ul two-column"><li class="fifty-fifty-content-mod-block-ul-li">Profile creation</li><li class="fifty-fifty-content-mod-block-ul-li">Profile optimization</li><li class="fifty-fifty-content-mod-block-ul-li">Posting</li><li class="fifty-fifty-content-mod-block-ul-li">Content creation</li><li class="fifty-fifty-content-mod-block-ul-li">Strategy</li><li class="fifty-fifty-content-mod-block-ul-li">Social scheduling</li></ul>
+<h2 class="h3 page-mod-heading">143% Increase in Social Conversions</h2>
+<h2 class="page-mod-heading ">Common Social Media Marketing Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">Why should I invest in social media marketing?</h3>
+<p class="faq-mod-answer" itemprop="text">Social media is a useful tool to help businesses reach their target audience and connect with the right people. Being present on social media builds trust and strengthens brand reputation—you can use your pages to showcase your business, aid in customer service, and learn from a community of loyal followers. And if you're looking to take your strategy to the next level, we suggest implementing social media ads. Learn more about our <a href="https://www.mainstreethost.com/social-media-advertising-services/">Social Media Advertising Services</a>.</p>
+<h3 class="faq-mod-question" itemprop="name">What role does social media marketing play in a digital marketing strategy?</h3>
+<p class="faq-mod-answer" itemprop="text">Social media acts as another channel of visibility for your business, allowing potential clients and loyal customers to connect with you and get to know your brand in a more personal way. From driving traffic to your website, to gaining valuable customer feedback, your social media presence helps to support, and ultimately strengthen, the overall digital marketing strategy for your business.</p>
+<h3 class="faq-mod-question" itemprop="name">What if I'm not on social media yet?</h3>
+<p class="faq-mod-answer" itemprop="text">That's no problem! We’ve helped plenty of clients with their social media setup—first figuring out which social media network to focus on for your business, then designing and optimizing your page to showcase your brand and drive traffic to your website. It's easy to get started, especially when you find the right social media marketing agency to help you along the way.</p>
+<h3 class="faq-mod-question" itemprop="name">What industries do you work with?</h3>
+<p class="faq-mod-answer" itemprop="text">Over the years, we have had the pleasure of working on social media accounts for a myriad of different businesses. Our team is well-versed in the inner-workings of each social media platform and what it takes to nurture a community within most industry spaces. We are able to take our social media packages and adapt them to create a custom strategy that works for your unique business.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #19. Do not repeat the prompt.

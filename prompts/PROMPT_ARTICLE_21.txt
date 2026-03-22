@@ -1,0 +1,201 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #21 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 21
+ORIGINAL_TITLE: Copywriting That Sells
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Write for People (And Google)</h2>
+<p>Effective copywriting tells a story. Several of Google’s latest updates have had a strong focus on effective, user-friendly copy that helps answer searchers questions.</p>
+<p>Our content marketing experts know not only how to write – and write well – but also write in a way that serves both people and algorithms. We can produce effective copy to use throughout your website, SEO-friendly descriptions to help your products rank, strong and succinct email campaigns, or blog posts that boost your visibility and credibility as an expert.</p>
+<h2 class="page-mod-heading center-heading-align">Copywriting Services</h2>
+<p>Your products and services must be described not only for prospective customers, but also in terms that search engines understand.</p>
+<p>We create a content marketing strategy that aligns with your core values and your audiences’ wants, needs, and preferred ways of consuming content. That’s the power and importance that content has in the modern age.</p>
+<h3 class="page-mod-heading left-heading-align">Blogs</h3>
+<p>Engage your audience with thought-provoking, industry-leading posts that inform and entertain.&nbsp; Our blog writing services provide relevant content, crafted to drive traffic and rank.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Engage your audience</li><li class="fifty-fifty-content-mod-block-ul-li">Expand your reach</li><li class="fifty-fifty-content-mod-block-ul-li">Establish authority</li></ul>
+<h3 class="page-mod-heading left-heading-align">Website Content</h3>
+<p>Create a lasting message that sells your services and promotes your products 365 days a year.&nbsp; Using search engine-friendly terms, we can help tell your business’s story.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Build brand awareness</li><li class="fifty-fifty-content-mod-block-ul-li">Tell your businesses story</li><li class="fifty-fifty-content-mod-block-ul-li">Optimized page copy for SEO</li></ul>
+<h3 class="page-mod-heading left-heading-align">Press Releases</h3>
+<p>Experience the power of tailored press release writing from Mainstreethost. Delivering the right message and proper distribution, our press release marketing services get the word out quickly and effectively.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Control your story</li><li class="fifty-fifty-content-mod-block-ul-li">Increase exposure</li><li class="fifty-fifty-content-mod-block-ul-li">Multi-channel distribution</li></ul>
+<h3 class="page-mod-heading left-heading-align">Emails &amp; Newsletters</h3>
+<p>Nurture and delight your prospects with personalized emails crafted to grow your business while connecting you to your customers.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Generate qualified leads</li><li class="fifty-fifty-content-mod-block-ul-li">Grow subscribers</li><li class="fifty-fifty-content-mod-block-ul-li">Increase conversions with sales copy</li></ul>
+<h3 class="page-mod-heading left-heading-align">Product Descriptions</h3>
+<p>Engage your audience with persuasive product descriptions constructed to inspire action.&nbsp; Showcase the value of your product or service with unique copy written with conversion in mind.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Content that sells</li><li class="fifty-fifty-content-mod-block-ul-li">Expand visibility</li><li class="fifty-fifty-content-mod-block-ul-li">Unique copy that engages your customers</li></ul>
+<h3 class="page-mod-heading left-heading-align">EBooks</h3>
+<p>Downloadable content provides a new way to grow your audience. EBooks are a proven method of educating, capturing and nurturing leads. Our writers/ graphic designers collaborate with you to create a professional ebook to generate leads.</p>
+<p>&nbsp;</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Gain qualified leads</li><li class="fifty-fifty-content-mod-block-ul-li">Educate your audience</li><li class="fifty-fifty-content-mod-block-ul-li">Establish yourself as an expert</li></ul>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Harris Malkovsky</span><span class="testi-mod-quotee-title">Owner</span><span class="testi-mod-quotee-comp"><span>,</span> Nick of Time Textiles</span>
+					</p>
+<h2 class="page-mod-heading">Our Process: </h2>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">1.</span> Meet Your Writer</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>To ensure that the story we are telling is true to your company and vision, a member of our content team will meet with you, to discuss the important details of your business and the products/services you offer.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">2.</span> Research</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Once we have learned a bit about you, industry research will be performed to ensure our copy includes the details your potential customers will be looking for.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">3.</span> Write</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>We craft quality copy that is user friendly, SEO conscious and include the details that makes your business one-of-a-kind. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">4.</span> Implement</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Finally, the page content formatted for SEO and implemented on your website.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">5.</span> Share</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Content promotion across your active social media platforms.</p>
+<h2 class="page-mod-heading">Why Mainstreethost?</h2>
+<p>Think of digital marketing as a test. It’s a test of your business, and a challenge to overcome. Lucky for you, we’re the smart kids in class who took the best notes and have the right answers. Copy from us and pass the digital marketing test with flying colors.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Talk to your Writer</h3>
+<p>The experience of a large agency with a small agency feel.  Have a conversation with your writer so our team can learn the ins and outs of your business.  The more we know, the better we can find the right words to deliver your message.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Great Content</h3>
+<p>Original content crafted to engage your audience.  Our writers create unique content written in a voice and tone that represents your business and connects with your audience.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">SEO-Friendly Content</h3>
+<p>Evergreen content thoughtfully developed to drive organic traffic; drafted with your customers and search engines in mind.  </p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Revisions</h3>
+<p>Need your content adjusted? We’ll make sure you're happy with the content we produce.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Personal</h3>
+<p>We want to understand your business so we can write the highest quality content for your business.  Work directly with our writing staff to build your content marketing strategy.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Experienced Team</h3>
+<p>Our skilled copywriters construct tailored content for your business designed to generate more traffic, more conversions and more customers.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #21. Do not repeat the prompt.

@@ -1,0 +1,252 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #13 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 13
+ORIGINAL_TITLE: Instant Traffic,
+Crafted to Convert.
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading ">A Careful Blend of Creativity and Science</h2>
+<p>Competing online is more challenging than ever. Targeted traffic attracts the right customers at any stage of the buying cycle. Imagine reaching your exact client when they are searching for your exact product.&nbsp; Imagine delighting your customers with a tailored message, enticing them to visit your site where they are just a few clicks away from checking out, adding to your bottom line.</p>
+<p><em>That’s Pay-per-click advertising (PPC).</em> Delivering a targeted ad to your potential customers at the exact moment they are searching.</p>
+<p>Generating qualified traffic goes much deeper than creating a few ads and selecting a handful of keywords. It involves in-depth research, testing, adaption, refinement and scaling. Our PPC team has a proven process dedicated to help your business hit the ground running.</p>
+<h3>How Does PPC Advertising Work?</h3>
+<p>Paid search ads are found among the search engine results on ad platforms like Google, Bing or Yahoo!, and some can even display on their partner websites depending on the types of ads you’re running.</p>
+<p>The foundation of PPC advertising starts with ad creation for specific keywords and developing a bid strategy to control your budget. Once setup, reviewed and set live, your ads will enter an auction to go up against other advertisers in the space who are going after the same keywords. This auction will then determine the position of the ads on the search engine results pages and you only pay when someone clicks your ad.</p>
+<p>With an effective PPC strategy, businesses can consistently earn one of the top spots in the search results and see higher conversions from users that are ready to buy.</p>
+<p>The pay-per-click advertising process can have a lot of moving parts and feel a bit overwhelming to some business owners that are also running day-to-day operations. That’s why it’s vital that you find a PPC management company that has the tools and expertise to drive real results while maximizing ad spend.</p>
+<h2 class="page-mod-heading left-heading-align">A Powerful Partner</h2>
+<p>By working with our team, you get the advantage of having access to a Google Partner. As a Partner agency, we are recognized for the proven results we deliver and are able to create more opportunities for our clients to grow and succeed through active Google Ads management.</p>
+<p>We know Google’s advertising practices and standards like the backs of our hands, and our knowledgeable PPC experts can help you with your Ad campaigns, whether you’re new to PPC or need help fine-tuning your hundredth campaign.</p>
+<ul>
+<li>Google Partner</li>
+<li>Over 25 years of managing successful Ad campaigns</li>
+</ul>
+<h2 class="page-mod-heading">Why Pay-Per-Click?</h2>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of all internet users search with Google (Net Marketshare)</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of people click on Google ads when shopping online. (Wordstream)</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of PPC visitors are more likely to purchase than organic visitors. (Unbounce)</h3>
+<h2 class="page-mod-heading">Paid Search Platforms</h2>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Google Ads</h3>
+<p>Google Ads (formerly Google AdWords) is one of the most popular forms of PPC advertising across many industries. That comes as no surprise with Google being the largest search engine in the world with over 3.5 billion searches—daily.</p>
+<p>Our team is well-versed in the nuances of Google Ads management and Google Shopping campaigns, allowing us to create strategies crafted to maximize ROI.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Expansive reach</li><li class="multi-col-mod-block-ul-li">Easy to understand dashboard</li><li class="multi-col-mod-block-ul-li">Certified Google Ads team</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Microsoft Ads</h3>
+<p>Microsoft Ads (formerly Bing PPC Ads) are what you'll find on Bing, Yahoo!, DuckDuckGo and AOL—Microsofts's top search engines. With over 14 billion monthly searches, Microsoft Advertising offers an impressive potential reach that holds a ton of opportunity for businesses looking to tap into a new market.</p>
+<p>Our team can help you determine the best advertising plan for your business through our strategic Bing Ads management.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Low competition</li><li class="multi-col-mod-block-ul-li">Reach a different demographic</li><li class="multi-col-mod-block-ul-li">Microsoft Advertising specialists</li></ul>
+<h2 class="page-mod-heading">A PPC Process that Clicks</h2>
+<p>With 25+ years in business, our team has been able to develop a proven PPC process that focuses on growth and Return on Ad Spend (ROAS). Our scalable solutions utilize a full suite of paid advertising formats to get your business in front of prospective customers almost immediately. Through proper campaign optimization and active management, we strive to effectively gain visibility for targeted keywords and drive results for your business.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">1.</span> Goals</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>You’ll be partnered with a dedicated account manager to talk about your business and help you define your goals. We take the time to learn about your needs, brand and company identity, so that together we can determine the best course of action for online success.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">2.</span> Strategy</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>We dive into researching your target market, competitors and keywords to develop a strategy that aligns with your goals and maximizes your budget. If you have a history of running ads, we’ll perform a PPC audit to gain more insight into past tactics and performance, allowing us to adapt our approach.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">3.</span> Setup</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Utilizing the insights we gained from our initial research, we will create your campaigns, ad groups, and ads, and determine a bid strategy. Our team will write focused ad copy that speaks to your ideal customer and targets relevant keywords that make sense for your business.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">4.</span> Conversion Tracking</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Our PPC team will set up analytics and conversion tracking which will allow us to track the actions visitors take after clicking your ads, like clicks to call, form completions, purchases and app installs. This valuable data will give us insight into campaign performance and ROI.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">5.</span> Ongoing Optimization</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Ongoing campaign optimization is key in achieving PPC success. That’s why we are constantly monitoring your ad campaigns and evaluating performance. By sifting out negative keywords, optimizing bid strategies and creating new ads, we can work to achieve peak performance in the search engine results page.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">6.</span> Review, Report &amp; Refine</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Through proactive maintenance and regular analysis, we can continue to test our approach, making any necessary adjustments to ensure your PPC campaigns are performing to the best of their ability. We keep you informed every step of the way with monthly reports and full transparency of your campaign progress.</p>
+<h2 class="page-mod-heading center-heading-align">PPC Management Services </h2>
+<p>Pay-per-click advertising allows you to purchase top positions for relevant keywords on search engines and their partner websites. With varying PPC ad formats you can reach your target audience in numerous ways. Our PPC management services allow you to utilize a full suite of paid advertising formats that deliver instant traffic to your site.</p>
+<h3 class="page-mod-heading left-heading-align">Responsive Search Ads (RSAs)</h3>
+<p>These text-based ads appear within a Google search above the organic search results. Search ads provide consumers with a snippet of information about your business, as well as a link to call you on mobile devices.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Text ads with snippet of business information</li><li class="fifty-fifty-content-mod-block-ul-li">Link to call on mobile</li><li class="fifty-fifty-content-mod-block-ul-li">Appear above organic search results</li></ul>
+<h3 class="page-mod-heading left-heading-align">Shopping Ads</h3>
+<p>Displayed above Google search results, Google Shopping ads include product images, prices and store information.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Include product image, price and merchant name </li><li class="fifty-fifty-content-mod-block-ul-li">Appear above organic search results</li><li class="fifty-fifty-content-mod-block-ul-li">High click-through rate</li></ul>
+<h3 class="page-mod-heading left-heading-align">Display Ads</h3>
+<p>Visual advertisements that display across the Google Display Network, Display ads can take the form of text, image, video and rich media. More than 2 million sites are a part of the Google Display Network, all of which have places on them that Display ads can appear.</p>
+<p>For example: your Display ad might appear between paragraphs in an online news article, to the right side of a block of text on a blog, or in a bar at the bottom of a popular mobile app.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Text, image, video or rich media advertisements</li><li class="fifty-fifty-content-mod-block-ul-li">Appear across the Google Display Network </li><li class="fifty-fifty-content-mod-block-ul-li">Great for increasing brand awareness</li></ul>
+<h3 class="page-mod-heading left-heading-align">Remarketing Ads </h3>
+<p>Have you ever visited a website—while considering the purchase of a product or to get more information about a service, only to have it follow you around the internet—from search engines, to news articles, to social media in the following weeks? The advertisements you saw are remarketing ads, and you can create them too.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Appear only after you visit the website</li><li class="fifty-fifty-content-mod-block-ul-li">Follow you across the web</li></ul>
+<h3 class="page-mod-heading left-heading-align">Local Service Listings</h3>
+<p>Local Services ads are designed to help you get more leads directly from Google by connecting your business with people who are searching for the services you offer. This type of PPC campaign will allow you to show up for people actively searching in your designated service area, and will prompt customers to call or message you directly from the ad.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Generate leads</li><li class="fifty-fifty-content-mod-block-ul-li">Get calls and messages</li><li class="fifty-fifty-content-mod-block-ul-li">Increase customers trust with a Google badge</li></ul>
+<h2 class="page-mod-heading content-mod-heading center-title-align">PPC vs. SEO</h2>
+<p>Though both of these marketing channels focus on earning placement in the search engine results page and driving traffic to your website, they are two very different approaches in a much larger digital marketing strategy.</p>
+<p>With search engine optimization, it’s about staying one step ahead of the search engines, ready to adjust your strategy to meet new challenges head on. That’s why our comprehensive SEO services combine in-depth research with constant analysis and refinement to deliver results for our clients.</p>
+<p>Having one of the first page spots in the organic search results shows both your authority and credibility in the industry. However, it can take months (or longer) to see major results since we’re at the mercy of the search algorithms.</p>
+<p>So while SEO focuses more on the long game, PPC is built for more of the quick wins.</p>
+<p>PPC advertising can begin delivering results almost immediately after launching your campaign. These hyper-targeted ads allow you to choose your budget, audience, and keywords to secure a top position on the pages that matter most for your business.</p>
+<p>SEO and PPC work hand in hand to help you create a strong online presence for your business and dominate in the search engine results page. These channels are vital parts of your digital marketing strategy both working towards the same goal of digital growth.</p>
+<h2 class="h3 page-mod-heading">357% Increase in Conversions</h2>
+<h2 class="page-mod-heading">Affordable PPC Packages</h2>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<h2 class="page-mod-heading">Don’t Think PPC Advertising Is for You?</h2>
+<p>If your business is struggling to gain a foothold in the marketplace, looking to expand, or improve growth this year – a proper PPC can make it happen. PPC advertising is ongoing – when PPC is executed correctly, your business should be making a positive return on investment. PPC continues to drive business through all stages of your business – from startup to IPO.</p>
+<p>Ongoing refinement, routine maintenance all while staying on top of your competitive landscape. Make no mistake effective PPC management takes an understanding of your industry and how PPC works. This means our skilled PPC managers work with you to understand your industry, how your customers are searching all to deliver the most targeted ads to drive business your way.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Strategic Options</h3>
+<p>With Search, Shopping, Display and Remarketing ads available, there are a variety of solutions to deliver the right message for your business.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Specified Reach</h3>
+<p>Whether you're a small, local shop or a global brand, targeting options allow you to choose exactly where your advertisements will be seen. </p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Controlled Budget</h3>
+<p>With Google Ads, you get to choose your daily budget and are able to increase or decrease budget as needed.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Increased Exposure</h3>
+<p>PPC advertisements appear above organic search results, putting you at the top of the search page (and the top of searchers’ minds).</p>
+<h2 class="page-mod-heading content-mod-heading center-title-align">...And If You Want to Extend Your Reeeeeach</h2>
+<p></p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #13. Do not repeat the prompt.

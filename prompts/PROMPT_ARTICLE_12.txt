@@ -1,0 +1,229 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #12 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 12
+ORIGINAL_TITLE: AEO: Become the Answer AI Engines Trust
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">What is Answer Engine Optimization?</h2>
+<p>Answer Engine Optimization (AEO) is the process of optimizing your content, data, and presence for the modern, AI-focused, search experience.</p>
+<p>AEO enhances how AI-powered search engines, voice assistants, large language models (LLMs), and AI systems understand and reference your brand. It makes your on-site and off-site information clearer, more consistent, and easier to understand.</p>
+<p>When you include AEO in your digital marketing, it helps your business get noticed more. It increases chances for your business to be mentioned, referenced or summarized in AI-generated answers on many platforms.</p>
+<h3>What AI Platforms Does AEO Target?</h3>
+<p>AEO can help your brand be cited wherever users are getting answers, including:</p>
+<ul>
+<li><strong>AI Chats and Large Language Models</strong> like ChatGPT, Google Gemini, Claude, Microsoft Copiliot, Perplexity, xAI Grok, and Meta AI.</li>
+<li><strong>Traditional search engines with AI Overviews</strong> such as Google or Bing.</li>
+<li><strong>AI-powered voice assistants</strong> like Siri, Alexa, Google Assistant, and Bixby.</li>
+</ul>
+<h2 class="page-mod-heading center-heading-align">Why Does AEO Matter for Your Business?</h2>
+<p>Answer Engine Optimization plays a pivotal role in strengthening visibility, not just on search results pages, but inside the answers AI systems deliver to users. AEO also improves how information is interpreted by AI systems, and supports your visibility as users shift toward conversational, answer-driven tools.</p>
+<h3 class="page-mod-heading left-heading-align">Reach Your Audience Where They Search</h3>
+<p>Today’s searchers use a mix of channels—AI chats, voice assistants, traditional search engines, and emerging conversational tools—to get the answers they need. AEO helps your business be present across these touchpoints, meeting your audience wherever (and however) they choose to ask their questions.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Presence across multiple touchpoints</li><li class="fifty-fifty-content-mod-block-ul-li">Capture emerging search behaviors</li><li class="fifty-fifty-content-mod-block-ul-li">Voice and conversational search</li></ul>
+<h3 class="page-mod-heading left-heading-align">Build Trust and Credibility</h3>
+<p>AEO helps structure your content so it can be understood and used as a direct response to user questions. When AI platforms, LLMs, search engines, and voice assistants cite your business in their responses, it reinforces your authority and builds trust with users seeking reliable information.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Enhanced brand recognition</li><li class="fifty-fifty-content-mod-block-ul-li">Improved user confidence</li><li class="fifty-fifty-content-mod-block-ul-li">Long-term authority building</li></ul>
+<h3 class="page-mod-heading left-heading-align">Stay Aligned with Search Trends</h3>
+<p>AI-driven experiences are rapidly reshaping how information is delivered. Major platforms now use generative answers, summaries, and voice results. AEO keeps your digital presence updated with these changes. Preparing your brand for new AI answer engines, search behaviors, and ranking signals.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Proactive positioning</li><li class="fifty-fifty-content-mod-block-ul-li">Broader platform compatibility</li><li class="fifty-fifty-content-mod-block-ul-li">Competitive advantage in AI search</li></ul>
+<h2 class="page-mod-heading content-mod-heading center-title-align">SEO vs. AEO</h2>
+<p>SEO (Search Engine Optimization) and AEO both contribute to increasing a business’s online presence. While they focus on different aspects of visibility, both are crucial aspects of a modern, comprehensive digital strategy.</p>
+<p></p>
+<h2 class="page-mod-heading">What Goes Into an AEO Strategy?</h2>
+<p>A comprehensive AEO strategy prepares your website's content, structure, and data. This helps AI-powered platforms understand it correctly. Then, the AI can show it as a relevant answer for real user questions. AEO also focuses on supplying AI systems with clear, complete information, increasing the number of ways LLMs can understand and reference your brand.</p>
+<p>Our approach includes multiple AEO services designed to help you appear across AI chats, conversational queries, and expanding AI-driven search experiences. And because your business stands apart, your AEO strategy will, too. Below, explore the services that contribute to effective answer engine optimization.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Content Strategy</h3>
+<p>Craft human-friendly, conversational, question-and-answer-rich content optimized for how humans ask and AI interprets.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Schema Markup</h3>
+<p>Implementation of structured data helps AI systems interpret, organize, and accurately display your business data, offerings, and expertise.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Technical Optimization</h3>
+<p>Technical optimization ensures that your website’s content, structure, and performance are easily understood and indexed by AI systems.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">PowerListings</h3>
+<p>Manage business information across key platforms to ensure AI tools access accurate, consistent data when generating answers.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Social Media</h3>
+<p>Optimizing social profiles helps AI recognize your brand better. It also makes your business more consistent and easier to find in AI-driven searches.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">AI Keywords</h3>
+<p>AI-focused keyword research that prioritizes intent-driven, conversational, long-tail queries that reflect real user questions.</p>
+<h2 class="page-mod-heading">Affordable AEO Packages</h2>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<h2 class="page-mod-heading left-heading-align">Amplify Your Business’s Online Presence with AEO</h2>
+<p>As user behavior shifts toward asking and receiving direct answers, your business needs to adapt. We’ve been optimizing brands through the evolution of search for over 25 years—and we’re ready to help you dominate the next phase.</p>
+<p>Whether you’re a startup seeking local search visibility or an established enterprise aiming for authoritative presence, our AEO services are designed to meet you where you are—and take you where you need to go.</p>
+<h2 class="page-mod-heading ">Frequently Asked Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">Do I need AEO and SEO?</h3>
+<p class="faq-mod-answer" itemprop="text">Yes—each serves a unique purpose. SEO ensures you rank in traditional search, while AEO positions you as the trusted answer for AI-driven questions, AI overviews and voice search. Together, they build a strong foundation for a complete digital visibility strategy.</p>
+<h3 class="faq-mod-question" itemprop="name">Will AEO work for all AI engines?</h3>
+<p class="faq-mod-answer" itemprop="text">AEO principles are designed for universal optimization. Each AI engine like ChatGPT, Gemini, or Perplexity understands data differently. But good, well-organized content helps your visibility on all major AI and LLM platforms.</p>
+<h3 class="faq-mod-question" itemprop="name">Will AEO replace traditional SEO?</h3>
+<p class="faq-mod-answer" itemprop="text">No—AEO complements <a href="https://www.mainstreethost.com/seo-services/">SEO services</a>, and both work hand-in-hand to cover every channel where users seek answers. From organic traffic, voice search, featured snippets and AI overviews.</p>
+<h3 class="faq-mod-question" itemprop="name">What if this is just a fad?</h3>
+<p class="faq-mod-answer" itemprop="text">AI-driven search is here to stay. Major platforms like Google, Microsoft, and Apple are adding AI assistants and generative search engines to daily user experiences.</p>
+<h3 class="faq-mod-question" itemprop="name">What if my customers aren’t using AI?</h3>
+<p class="faq-mod-answer" itemprop="text">They may not realize it, but they already are. Even if they aren’t searching in an AI chatbot, AI Overviews on traditional search engines, voice assistants, and even some online marketplace search functions are AI-powered.</p>
+<h3 class="faq-mod-question" itemprop="name">What is the difference between GEO &amp; AEO?</h3>
+<p class="faq-mod-answer" itemprop="text">AEO focuses on getting content into direct answer formats within search results, like featured snippets, instant answers, and voice search. GEO (<a href="https://www.mainstreethost.com/geo-services/">Generative Engine Optimization</a>) aims to include your content in larger AI-generated summaries and detailed responses. </p>
+<h3 class="faq-mod-question" itemprop="name">What is the difference between SEO &amp; AEO?</h3>
+<p class="faq-mod-answer" itemprop="text">SEO focuses on improving your website's visibility in traditional search engine results pages, targeting keyword rankings and organic traffic from platforms like Google and Bing. AEO (Answer Engine Optimization) is designed to position your content as the source for AI-generated answers across chatbots, voice assistants, and AI-powered search results.</p>
+<h3 class="faq-mod-question" itemprop="name">How long does it take to see results from AEO?</h3>
+<p class="faq-mod-answer" itemprop="text">AEO is a long-term strategy, similar to SEO. While some improvements in structured data and content clarity can be implemented quickly, it typically takes time to see consistent results in AI answer engines. The timeline depends on factors like your current content quality, industry competition, and how frequently AI systems crawl and update their knowledge bases.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #12. Do not repeat the prompt.

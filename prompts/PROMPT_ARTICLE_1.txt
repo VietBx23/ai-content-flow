@@ -1,0 +1,260 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #1 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 1
+ORIGINAL_TITLE: A Fresh Approach to Modern SEO Services
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Measure Your Website's Performance</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">So, Why is SEO Still So Important?</h2>
+<p>Most internet users begin their session by searching for something—that something is a need. People use the internet to fulfill their need for information, whether it’s settling a bet on who the 14th president was (Franklin Pierce, by the way) or finding a local restaurant, perfect piece of clothing, or the ideal contractor for a home remodel.</p>
+<h3>What is SEO?</h3>
+<p><strong>Search engine optimization (SEO)</strong> is the process of helping customers connect with your business online through a variety of optimization tactics designed to increase your organic search traffic.</p>
+<p>Our team uses modern SEO services, backed by the best digital marketing practices, to increase your organic traffic &amp; search engine rankings for vetted, targeted keywords and long-tail phrases that drive business to your site. Search engine optimization services are the foundation for any successful online marketing strategy, however, finding the right SEO company can be a challenge. Let our SEO experts simplify the process for you by designing a successful SEO strategy that fits your goals and budget.</p>
+<h3>How Does SEO Work?</h3>
+<p>It all starts with the search engines (like Google). Every search engine sends out crawlers to gather all the content and information they can from across the internet in order to build an index. When a query comes through, the search engine’s algorithm sifts through that index in order to provide the most important and relevant information in the search results, commonly know as the search engine rankings.</p>
+<p>And that’s where SEO comes in. Optimization allows us to help search engines understand what’s on your website, the value your business has to offer, and how you connect to relevant keywords. It’s the foundation that drives organic traffic to your website and strengthens every aspect of your digital marketing strategy.</p>
+<p>But major search engines are constantly evolving their algorithms and strategies to meet rising user demands. That’s why it’s essential to maintain a sustainable optimization strategy that is continuously working for you and your business.</p>
+<h3>Growing Your Business with SEO</h3>
+<p>3.5 billion searches are made everyday on Google alone, and with so many competing for top spots in the search results, gaining visibility is key. But it’s through expert keyword research and SEO refinement that your business will earn the visibility it deserves to effectively add to your bottom line.</p>
+<p>By partnering with an SEO provider, you have a full team of experts working toward your digital success. So whatever your goal is—driving traffic, generating leads, maximizing sales, increasing brand awareness—we’ve got you covered. You could say our SEO strategies are optimized for success. 🙂</p>
+<h2 class="page-mod-heading">60,000+ Searches Happen Each Second</h2>
+<h3 class="anim-pct-circle-mod-group-stat-title center-title-align">of online experiences begin with a search engine</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title center-title-align">of people never scroll past the first page of results</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title center-title-align">of users research a product before making a purchase</h3>
+<h2 class="page-mod-heading">10 Steps to SEO Success</h2>
+<p>SEO is a process. It takes time and plenty of research to find what connects with your audience in order to achieve success in the organic search results. That's why our SEO process starts with you. You know your business best and your goals will act as the driving force behind your SEO strategy. So before we start any work, our team takes the time to get to know you and your business. By learning more about your audience, business model and competition, our team can work more effectively to develop a customized search engine optimization strategy tailored to your exact needs.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">1.</span> Your Goals</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Our experienced marketing consultants work with you to define your digital marketing goals, developing an initial platform to start strategizing your SEO plan. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">2.</span> Site Audit</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>By combing through your website, we gain a better understanding of the strengths and weaknesses of your current position. Using an extensive range of SEO tools, we identify and prioritize the elements of your website that will provide the most benefit.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">3.</span> Competitive Analysis</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Auditing your competitors’ actions is a proven way to distinguish your unique value proposition. This also helps our SEO team highlight your business’ strengths while staying in tune with the competitive landscape of your industry.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">4.</span> Keyword Research</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>This critical phase involves an in-depth analysis of popular search terms, combined with useful insights into how your customers are searching. Our team analyzes search volume, competition and opportunity through a host of keyword tools to identify the terms that are most valuable for your business' growth.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">5.</span> Mapping Optimization</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Our SEO strategists lay out how your optimization plan will be implemented, assigning proper key phrases to the appropriate pages on your site. This crucial step ensures your customers find you when searching for terms relevant to your business, products or services. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">6.</span> Implementation</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Utilizing our research and optimization map, our SEOs apply on-page optimization to your website. We keep track of all changes that we make, helping our team gauge the effectiveness of our plan.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">7.</span> Monitor Traffic &amp; Rankings</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>We monitor how your site is performing by analyzing metrics collected via Google Analytics and Search Console. These insights not only show us how your site is performing, but can also open our eyes to new opportunities or identify failures. It’s not a crystal ball, but it’s pretty close!</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">8.</span> Refine SEO Plan</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Using site performance data, we modify our SEO plan and continue to improve your search engine optimization. Studying your analytics data allows us to make necessary adjustments to your optimization and continue to convert visitors into customers.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">9.</span> Content Creation</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>With our content marketing services, our team develops unique content targeted to engage your customers and perform in the search engines.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">10.</span> Reporting &amp; Refinement</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>We continue to monitor and report your site’s performance routinely. This includes checking your analytics data along with your site’s overall health, allowing our team to stay on top of your site’s positioning in the marketplace.</p>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Jonathan Fortuna</span><span class="testi-mod-quotee-title">Owner</span><span class="testi-mod-quotee-comp"><span>,</span> Fly Fire Guide Service</span>
+					</p>
+<h2 class="page-mod-heading">Which SEO Solution is right for you?</h2>
+<p>We were founded on SEO over 25 years ago and with that much experience, we know what we're talking about when it comes to defining what searchers and search engines are looking for. Throughout the years, our approach to SEO has adapted alongside every algorithm update and shift in the digital landscape. With new techniques, hours (more like days) of keyword research, and a team that makes it a point to stay up to date on industry trends, we've been able to continuously develop our professional SEO services and create plans that focus on each business' needs.</p>
+<p>Whether you’re a brand-new startup looking to establish a name, remedy dated optimization techniques, or boost your established website’s performance, our team provides the tools, experience and knowledge you need in your corner to grow your business.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Local SEO</h3>
+<p>If you hope to dominate, you need a complete local SEO strategy that drives and delivers results.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Local search optimization</li><li class="multi-col-mod-block-ul-li">Google Business Profile</li><li class="multi-col-mod-block-ul-li">Citation setup and optimization</li><li class="multi-col-mod-block-ul-li">Localized content creation</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Ecommerce SEO</h3>
+<p>Get clicks, drive conversions, and increase sales on your website with optimized eCommerce.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Product optimization</li><li class="multi-col-mod-block-ul-li">Site architecture</li><li class="multi-col-mod-block-ul-li">Enhanced eCommerce analytics</li><li class="multi-col-mod-block-ul-li">Brand awareness</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Technical SEO</h3>
+<p>Technical SEO provides businesses with the foundation required to scale marketing success.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Backlink analysis</li><li class="multi-col-mod-block-ul-li">Website migrations</li><li class="multi-col-mod-block-ul-li">Schema markup</li><li class="multi-col-mod-block-ul-li">Image optimization</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">SEO Analytics</h3>
+<p>All of our SEO services feature a basic analytics package. If you're ready for a bit more, explore!</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Google Analytics</li><li class="multi-col-mod-block-ul-li">Google Tag Manager</li><li class="multi-col-mod-block-ul-li">User behavior data</li><li class="multi-col-mod-block-ul-li">Reporting and insights</li></ul>
+<h2 class="page-mod-heading">Affordable SEO Packages</h2>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<h2 class="h3 page-mod-heading">186% Increase in Organic Traffic</h2>
+<h2 class="page-mod-heading">Strengthening Your Online Presence</h2>
+<p>To truly strengthen your online presence, it's essential to go beyond just SEO. While optimizing your website for search engine algorithms and improving keyword rankings is a crucial component, leveraging multiple marketing channels can help you reach your target audience more effectively. By utilizing a mix of strategies, from social media to content marketing, you can connect with potential customers in diverse ways. Our team develops custom strategies tailored to your business goals, ensuring your SEO efforts align with broader marketing initiatives. This holistic approach helps attract qualified leads, boost your visibility, and ultimately drive higher conversions. With the right combination of tactics, you'll not only improve your rankings but also create lasting relationships with your target audience, turning visitors into loyal customers.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">Content Marketing</h3>
+<p>Content marketing is essential for driving traffic and enhancing SEO. By creating keyword-rich blog posts and a solid content strategy, you can not only improve your keyword rankings but also engage your target audience. High-quality content establishes authority, attracts qualified leads, and complements your SEO efforts.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">Web Design</h3>
+<p>A well-designed website plays a critical role in SEO success. SEO-backed web design focuses on optimizing user experience, mobile responsiveness, and site structure, all of which enhance your keyword rankings and help ensure that visitors stay longer, leading to better conversion rates and stronger SEO performance.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">Social Media Marketing</h3>
+<p>Social media boosts your online presence by driving traffic and engaging with your target audience. By sharing valuable content and building relationships, social media assists SEO by increasing brand awareness, generating qualified leads, and encouraging natural backlinks that enhance your search engine rankings.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">PowerListings (Local Citations)</h3>
+<p>Citations help build credibility and improve local SEO rankings. By listing your business on reputable directories, you enhance online visibility, increase trust, and drive more qualified leads. Citations complement SEO by signaling to search engines that your business is credible and authoritative.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">Generative Engine Optimization (GEO)</h3>
+<p>Generative Engine Optimization (GEO) targets specific AI-driven search queries and improves keyword rankings by optimizing content to match user intent. GEO services help capture generative search traffic, attracting potential customers who are actively utilizing AI search for what you offer, aligning perfectly with your SEO strategy.</p>
+<h3 class="multi-col-mod-block-title left-title-align med-title-size">Pay-Per-Click (PPC) Management</h3>
+<p>PPC (Pay-Per-Click) advertising allows you to reach your target audience instantly. While SEO efforts take time, PPC can drive immediate traffic and generate qualified leads. This targeted approach complements your SEO by increasing visibility and providing insights that can improve your overall SEO strategy.</p>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Chris Feroli</span><span class="testi-mod-quotee-title">President</span><span class="testi-mod-quotee-comp"><span>,</span> A Quality Home Inspections</span>
+					</p>
+<h2 class="page-mod-heading ">Common SEO Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">Does your SEO work for all major search engines?</h3>
+<p class="faq-mod-answer" itemprop="text">Yes! Our SEO team focuses on optimizing your website for all major search engines. Google remains the dominant search engine in most countries, but there are several other search engines that account for a good portion of organic traffic across the internet. Some of the most popular search engines include: Google, Bing, Yahoo, Baidu, Yandex, Ask and DuckDuckGo.</p>
+<h3 class="faq-mod-question" itemprop="name">Can you optimize my Google Business Profile?</h3>
+<p class="faq-mod-answer" itemprop="text">Definitely—our SEO team is well-versed in the nuances of Google Business profile (GBP), formerly known as Google My Business. We can set up and optimize your Business Profile with all accurate and relevant information to help gain exposure for your business in the local search results and Google Maps. Check out our <a href="https://www.mainstreethost.com/local-seo-services/">Local SEO Services</a>.</p>
+<h3 class="faq-mod-question" itemprop="name">How do I know which type of SEO I need?</h3>
+<p class="faq-mod-answer" itemprop="text">There are a variety of factors that influence the creation of an optimization plan. The simplest way to figure out the right approach for your online presence is to talk with a qualified SEO expert. A professional SEO company will be able to determine the best long-term SEO strategy for your business.</p>
+<h3 class="faq-mod-question" itemprop="name">What is Ecommerce SEO?</h3>
+<p class="faq-mod-answer" itemprop="text"><a href="https://www.mainstreethost.com/ecommerce-seo-services/">Ecommerce SEO</a> is the process of optimizing your site and products to increase visibility of your online shop in the search engine results page. By focusing on relevant keywords that your ideal customer is searching for, we are able to drive traffic and increase conversion rates for your eCommerce business.</p>
+<h3 class="faq-mod-question" itemprop="name">What is Technical SEO?</h3>
+<p class="faq-mod-answer" itemprop="text">Technical SEO focuses on improving more complex and specialized aspects of your website. The goal here is to improve performance in organic search results while also assisting with user experience. <a href="https://www.mainstreethost.com/technical-seo-services/">Technical SEO</a> often involves things like website speed optimization, crawlability, performance boosts, and addressing indexing issues and site errors.</p>
+<h3 class="faq-mod-question" itemprop="name">Do you offer other search engine marketing services?</h3>
+<p class="faq-mod-answer" itemprop="text">Yes, we offer a full suite of search engine marketing solutions that include web design, social media marketing, copywriting, and PPC management. As a team, we have been able to expand our expertise and further develop our services to provide comprehensive <a href="https://www.mainstreethost.com/digital-marketing-services/">digital marketing strategies</a> for our clients.</p>
+<h3 class="faq-mod-question" itemprop="name">Could you give me some free SEO tips?</h3>
+<p class="faq-mod-answer" itemprop="text">Yes, of course! Our SEO company is filled with optimization enthusiasts who are always looking to help business owners with their digital marketing research. (We even have a few tips that you can check out on our blog!) But what truly offers the best insight into your optimization and website performance is our free SEO audit—it's just a simple way for us to take a look under the hood and better understand what may be holding your site back.</p>
+<h3 class="faq-mod-question" itemprop="name">Can you perform an SEO audit on my website?</h3>
+<p class="faq-mod-answer" itemprop="text">Of course we can! We offer multiple levels of audits. Our basic&nbsp;SEO audit offers insights into your optimization and website performance. It gives us the opportunity to take a look under the hood and better understand what may be holding your site back. We also offer a more in-depth analysis that dives much deeper into the quality of your optimization. This higher level audit benefits clients who have been doing SEO for a while and are looking to implement a more advanced strategy. <a href="https://www.mainstreethost.com/marketing/seo-audit/" target="_blank">Get a free SEO audit here</a>.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #1. Do not repeat the prompt.

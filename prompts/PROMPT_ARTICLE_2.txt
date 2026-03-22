@@ -1,0 +1,208 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #2 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 2
+ORIGINAL_TITLE: Grow with Local SEO Services
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Start with a Free Local SEO Review</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Trying to Get Noticed Can Be Exhausting</h2>
+<p>Let’s face it—with Google constantly updating the way it displays local business results, succeeding at local search can be hard. In today’s marketplace you can’t afford to only focus on a single element of search. If you hope to dominate, you need a complete local SEO strategy that drives customers to your business and not the competitor down the street.</p>
+<p>Our SEO team lives local search day in and day out. We’re geeks for the stuff. Our local SEO experts have been doing this for quite some time—over two decades—so we know a thing or two about driving results. We stay up to date on local search changes and adapt our strategies accordingly.</p>
+<p>There is no magic bullet. There are no instant rankings. Instead, we work with you to deliver a proven process and long-term local SEO strategy that will consistently build your digital presence.</p>
+<h2 class="page-mod-heading left-heading-align">What is Local SEO?</h2>
+<p>Local SEO is the process of optimizing your website (and its content) for optimal visibility in the search results when a local-intent based search occurs.</p>
+<p>In fact, you’re already pretty familiar with local SEO…</p>
+<p><strong>Imagine this:</strong> You’re in the market for a new widget, so you pull out your phone and search “widgets near me.”</p>
+<p><strong>Boom!</strong> In a microsecond, Google will do a million things all at once including: pulling historical data, checking cookies, looking at personalization factors, determining your location based on IP, Wi-Fi or GPS data… <em>and oh yeah, they’ll also use their totally awesome algorithm to understand the intent behind your search query, “widgets near me.”</em></p>
+<p><strong>Then, in a blink of an eye… </strong>A search results page appears! You instinctively click the top result and find a local seller of widgets. Conveniently. Near. You.</p>
+<p><strong>…and that my friend, is the magic of local SEO.</strong> It’s all about providing the necessary information to Google (and other search engines) to match your local business to people searching for the products and services you offer at the exact moment they’re searching for it.</p>
+<h2 class="page-mod-heading left-heading-align">How Local Search Works</h2>
+<p>Local search success involves many factors; two of which are Pigeon and Possum—major Google algorithm changes that dramatically impacted local search results.</p>
+<p>Understanding the local search market and how algorithm changes like these can impact businesses like yours is what our team thrives on. We’ve been through these changes; we know what local search was like before, during and after the implementation of these updates and revisions. So, consider us the perfect zookeepers—or animal control experts—to find your business local search success</p>
+<h2 class="page-mod-heading">Did You Know?</h2>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of all Google searches are local</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of smartphone searchers visit a store within a day</h3>
+<h3 class="anim-pct-circle-mod-group-stat-title left-title-align">of local mobile searches result in an in-store purchase</h3>
+<h2 class="page-mod-heading">Local SEO Services</h2>
+<p style="margin-top:-3.5rem;">Even though you understand how important local SEO is for your business, it can still be quite overwhelming. That’s why we placed great care into developing local SEO services that are flexible for businesses and budgets of any size. Whether you’re a new or established business looking to maximize your local presence, we’ve got you covered.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Local<br>Optimization</h3>
+<p>Search engine optimization strategically targeted towards the audience in your community. Our local SEO team drives customers in-store and online through keyword research and intelligent on-page SEO.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Content<br>Creation</h3>
+<p>Locally optimized content, written by experienced copywriters. Our team has a deep understanding of creating local content that connects with your customers.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Landing<br>Pages</h3>
+<p>Creating a strong local presence starts with your website. Our design team focuses on developing websites that are structured to accommodate the needs of local searchers.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Google<br>Business Profile</h3>
+<p>Strategic optimization of your Google Business Profile (formerly Google My Business) for maximum exposure on the local search results page and within Google Maps.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Reputation<br>Management</h3>
+<p>What do customers think of you? Make sure you put your best foot forward by balancing and monitoring your reviews across a host of sites. Our team will guide you through the process of cultivating positive reviews and assist you in handling the inevitable negative ones gracefully.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Local<br>Citations</h3>
+<p>Fix, create and clean up your local listings. Local directory listings (citations) play a major role in local search optimization; our team will get your business listed in all of the necessary directories (70+) to improve your exposure.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Paid<br>Advertising</h3>
+<p>Paid advertising can provide that extra push to dominate your local market. Our team has successfully managed hundreds of local campaigns from the ground up.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Schema<br>Markup</h3>
+<p>English is great, but we can help translate your website content into a language that search engines will understand. Schema markup is a coding language our local SEO team implements that clearly tells the search engines what your web content is about.</p>
+<h2 class="page-mod-heading left-heading-align">Generative Engine Optimization (GEO)</h2>
+<p>AI-powered search is significantly reshaping the way local businesses are being found online. Not only has it taken on it’s own form in generative engines like ChatGPT and Google Gemini, but AI-generated summaries are taking prime real estate in the traditional search engine results page as well.</p>
+<p>Generative Engine Optimization (GEO) is the process of helping businesses achieve visibility in AI-driven search and conversational platforms. We utilize several tactics to ensure your local business is aligned with what chatbots, voice assistants and AI search platforms are looking for: well-structured data, accurate business information and AI-friendly websites and content.</p>
+<h2 class="page-mod-heading left-heading-align">Local SEO and Your Business </h2>
+<p>Here’s the deal, people are looking for quick, efficient ways to find local businesses close to them. If you’re not in the local search results, you’re not being found.</p>
+<p>With voice search, smartphones and instant answers at the forefront of search, immediate accessibility is key. In fact, local searches lead to 50% of mobile consumers visiting a store within one day (Google). And Google says these people are ready to buy once they are in store.</p>
+<p>Optimizing your local business presence involves many factors that all work together to help your business stand out from your competition. Our experienced SEO team will bring cohesion to these factors that influence modern search results that benefit your business and searchers alike. With expert local SEO services, our team is poised to help your business be found online, when it matters most.</p>
+<h2 class="page-mod-heading left-heading-align">Why Choose Our Local SEO Agency?</h2>
+<p>We were founded on search engine optimization over 25 years ago, and it continues to be the heart of our company today. Staying up to date on the latest trends and industry best practices, as well as keeping our skills sharp is the difference between our local SEO services and our competitors. Our process starts with you: learning about who you are as a brand, your story and your unique business goals.</p>
+<p>Following industry best practices (and a few local SEO tricks we’ve learned throughout the years!), we are able to take the necessary steps to create an online platform for your local business to grow.</p>
+<p>So, take charge of your online presence and invest in your local SEO strategy.</p>
+<p>By only practicing the latest in digital marketing techniques, we can transform your online presence into a platform that drives [digital] traffic to your website, and [foot] traffic to your store.</p>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">George Sapp &amp; Clint Hartley</span><span class="testi-mod-quotee-title">Co-Owners</span><span class="testi-mod-quotee-comp"><span>,</span> Rowe's Flowers</span>
+					</p>
+<h2 class="page-mod-heading ">Common Local SEO Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">Why is local SEO important?</h3>
+<p class="faq-mod-answer" itemprop="text">Local businesses are constantly at battle for visibility in their market. An effective local SEO strategy could make the difference. With the target market being a local audience, this type of SEO strategy is focused on driving both online traffic to your website and foot traffic to your physical storefront. Through locally optimized content, schema markup and other tactics, our SEO team can help elevate your online presence and start getting the results your business deserves.</p>
+<h3 class="faq-mod-question" itemprop="name">Why don’t I show up when I Google my business name?</h3>
+<p class="faq-mod-answer" itemprop="text">If you’re not seeing your business in Google Maps or the local 3-pack, it could be that your Google Business Profile isn’t reflecting correct information or potentially isn’t verified yet. It also could be that your business lacks location authority, meaning even though you’re in the area, other competitors are beating you out. You can easily build up your authority by ensuring that your info is comprehensive and up-to-date both on your Business Profile, as well as on other citation listings on relevant sites. </p>
+<h3 class="faq-mod-question" itemprop="name">What’s the difference between local SEO and traditional SEO?</h3>
+<p class="faq-mod-answer" itemprop="text">At their core, local SEO and traditional SEO use many of the same tactics in order to earn your site more visibility online. But where a more traditional SEO strategy focuses on gaining visibility on a larger scale, nationally or internationally, local SEO is the process of optimizing your site for local-intent based searches. With our local SEO services, the goal is to connect you with people searching in your area and earn you a spot in the local pack.</p>
+<h3 class="faq-mod-question" itemprop="name">Can you perform a local SEO audit on my site?</h3>
+<p class="faq-mod-answer" itemprop="text">Definitely—and we encourage it! Our audit takes a look under the hood and offers valuable insights into your SEO and overall website performance. We can also connect you with a strategist to check on your local citations and business listings to ensure all of the major directories, maps, etc. are showing accurate information for your company. <a target="_blank" rel="noopener noreferrer" href="https://www.mainstreethost.com/marketing/seo-audit/">Get your free SEO audit here!</a></p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #2. Do not repeat the prompt.

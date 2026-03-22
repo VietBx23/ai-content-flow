@@ -1,0 +1,254 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #29 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 29
+ORIGINAL_TITLE: 17 Customer Service Quotes Every Business Should Live By — Mainstreethost
+ORIGINAL_HTML: 
+<p>Customer service is an integral part of every business. It’s your customer’s lifeline—a place where they know they can always go to find help, understanding, and resolution.</p>
+<p>That’s why creating an excellent customer experience should be everyone’s No. 1 priority.</p>
+<p>A survey by Hyken discovered that <a href="https://www.zendesk.com/blog/customer-service-statistics/" target="_blank" rel="noreferrer noopener">half of consumers find great customer service to be more important than price</a>. 🤯</p>
+<p>Customer service, customer care, customer support—these teams can go by many names and that’s because they essentially do it all to ensure customer satisfaction, retention, and success.</p>
+<p>And they are taking on more now than ever before, with 88% of service professionals saying that <a href="https://www.salesforce.com/blog/customer-service-stats/">customer expectations have bec</a><a href="https://www.salesforce.com/blog/customer-service-stats/" target="_blank" rel="noreferrer noopener">o</a><a href="https://www.salesforce.com/blog/customer-service-stats/">me higher than they used to be</a>.</p>
+<p>It’s a demanding role, and one that everyone within the business needs to support.</p>
+<h2 class="wp-block-heading" id="h-what-makes-a-customer-service-team-great">What Makes a Customer Service Team Great?</h2>
+<p>There are many things that make a customer service team great, but these are the qualities that we think really stand out:</p>
+<p><strong>Knowledge:</strong> A crucial role that customer service must play is being the master of the products or services the business offers. One has to know details, processes and then some, in order to have effective, productive conversations with a customer.</p>
+<p><strong>Empathy:</strong> When you can fully see from your customer’s perspective and have understanding for their issue, situation, complaint, etc., then you can really meet them where they’re at to find the right solutions.</p>
+<p><strong>Patience:</strong> Whether happy or angry, a calm, patient presence is key to making any customer feel like they have the floor and their voice will be heard.</p>
+<p><strong>Follow-through:</strong> Customers are looking for support and answers, so creating a plan of action and following through on that plan is key.</p>
+<p><strong>Attentiveness:</strong> Active listening and attention to detail is what every customer service team must offer when speaking with a customer. They need to be met with thoughtfulness and consideration.</p>
+<h2 class="wp-block-heading" id="h-customer-service-quotes-to-live-by">Customer Service Quotes to Live By</h2>
+<p>Whether you’re just starting out or are a seasoned business owner, it never hurts to remember the importance of your customers. After all, you wouldn’t be around if it weren’t for them.</p>
+<p>For a little inspiration, here are 17 customer service quotes every business should live by:</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“A customer is the most important visitor on our premises. He is not dependent on us. We are dependent on him. He is not an interruption in our work. He is the purpose of it. He is not an outsider in our business. He is part of it. We are not doing him a favor by serving him. He is doing us a favor by giving us an opportunity to do so.”<br>– Mahatma Gandhi</p>
+<p></p>
+</blockquote>
+<p>“A customer is the most important visitor on our premises. He is not dependent on us. We are dependent on him. He is not an interruption in our work. He is the purpose of it. He is not an outsider in our business. He is part of it. We are not doing him a favor by serving him. He is doing us a favor by giving us an opportunity to do so.”<br>– Mahatma Gandhi</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Your most unhappy customers are your greatest source of learning.”<br>– Bill Gates</p>
+<p></p>
+</blockquote>
+<p>“Your most unhappy customers are your greatest source of learning.”<br>– Bill Gates</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“We see our customers as invited guests to a party, and we are the hosts. It’s our job every day to make every important aspect of the customer experience a little bit better.”<br>– Jeff Bezos</p>
+<p></p>
+</blockquote>
+<p>“We see our customers as invited guests to a party, and we are the hosts. It’s our job every day to make every important aspect of the customer experience a little bit better.”<br>– Jeff Bezos</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Know what your customers want most and what your company does best. Focus on where those two meet.”<br>– Kevin Stirtz</p>
+<p></p>
+</blockquote>
+<p>“Know what your customers want most and what your company does best. Focus on where those two meet.”<br>– Kevin Stirtz</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Make the customer the hero of your story.”<br>–&nbsp;Ann Handley</p>
+</blockquote>
+<p>“Make the customer the hero of your story.”<br>–&nbsp;Ann Handley</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Don’t find customers for your products, find products for your customers.”<br>– Seth Godin</p>
+</blockquote>
+<p>“Don’t find customers for your products, find products for your customers.”<br>– Seth Godin</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Be genuine. Be remarkable. Be worth connecting with.”<br>– Seth Godin</p>
+</blockquote>
+<p>“Be genuine. Be remarkable. Be worth connecting with.”<br>– Seth Godin</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Do what you do so well that they will want to see it again and bring their friends.”<br>– Walt Disney</p>
+</blockquote>
+<p>“Do what you do so well that they will want to see it again and bring their friends.”<br>– Walt Disney</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Stop selling. Start helping.”<br>– Zig Ziglar</p>
+<p></p>
+</blockquote>
+<p>“Stop selling. Start helping.”<br>– Zig Ziglar</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“There are no traffic jams along the extra mile.”<br>– Roger Staubach</p>
+</blockquote>
+<p>“There are no traffic jams along the extra mile.”<br>– Roger Staubach</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Get closer than ever to your customers. So close, in fact, that you tell them what they need well before they realize it themselves.”<br>– Steve Jobs</p>
+</blockquote>
+<p>“Get closer than ever to your customers. So close, in fact, that you tell them what they need well before they realize it themselves.”<br>– Steve Jobs</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"></blockquote>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Customers don’t expect you to be perfect. They do expect you to fix things when they go wrong.”<br>– Donald Porter</p>
+</blockquote>
+<p>“Customers don’t expect you to be perfect. They do expect you to fix things when they go wrong.”<br>– Donald Porter</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“The customer’s perception is your reality.”<br>– Kate Zabriskie</p>
+</blockquote>
+<p>“The customer’s perception is your reality.”<br>– Kate Zabriskie</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Customer service is not a department, it’s everyone’s job.”<br>– Anonymous</p>
+<p></p>
+</blockquote>
+<p>“Customer service is not a department, it’s everyone’s job.”<br>– Anonymous</p>
+<p></p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Every contact we have with a customer influences whether or not they’ll come back. We have to be great every time or we’ll lose them.”<br>– Kevin Stirtz</p>
+</blockquote>
+<p>“Every contact we have with a customer influences whether or not they’ll come back. We have to be great every time or we’ll lose them.”<br>– Kevin Stirtz</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“If you make a sale, you can make a living. If you make an investment of time and good service, you can make a fortune.”<br>– Jim Rohn</p>
+</blockquote>
+<p>“If you make a sale, you can make a living. If you make an investment of time and good service, you can make a fortune.”<br>– Jim Rohn</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“Make every interaction count, even the small ones. They are all relevant.”<br>– Shep Hyken</p>
+</blockquote>
+<p>“Make every interaction count, even the small ones. They are all relevant.”<br>– Shep Hyken</p>
+<h2 class="wp-block-heading" id="h-looking-ahead">Looking Ahead</h2>
+<p>We deliver the best customer service when we are solely focused on the customer; it’s their experience, their perspective, and their needs that matter most.</p>
+<p>With that, we’ll leave you with just one more (bonus) quote:</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>“The success of our clients is truly our success; we’d be nowhere without them.”<br>– Ross Marranca</p>
+<p></p>
+</blockquote>
+<p>“The success of our clients is truly our success; we’d be nowhere without them.”<br>– Ross Marranca</p>
+<p></p>
+<p class="single-tags"><span class="tags-title">Topics In This Post:</span> <a href="https://www.mainstreethost.com/blog/tag/business/" rel="tag">Business</a> <a href="https://www.mainstreethost.com/blog/tag/customer-service/" rel="tag">Customer Service</a> <a href="https://www.mainstreethost.com/blog/tag/quotes/" rel="tag">Quotes</a></p>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #29. Do not repeat the prompt.

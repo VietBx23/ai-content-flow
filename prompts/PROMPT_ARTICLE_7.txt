@@ -1,0 +1,177 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #7 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 7
+ORIGINAL_TITLE: Carts that Convert
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Let's Discuss Your Goals</h2>
+<h2 class="page-mod-heading center-heading-align">Ecommerce Website Design</h2>
+<p>Your website is not your leisure activity; it is your digital storefront. Not only is it a platform to help grow your business online, but your website will also generate more opportunity to contribute to your bottom line. Prospective customers can window shop by reviewing the products or services on your site and make a purchase online from the comfort of their own home.</p>
+<h3 class="page-mod-heading left-heading-align">A Platform for your Products </h3>
+<p>Our experienced designers construct websites to showcase your products, allowing you to expand and grow your business, increasing your sales and expanding your business to the world.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Showcase your products</li><li class="fifty-fifty-content-mod-block-ul-li">Expand your reach</li><li class="fifty-fifty-content-mod-block-ul-li">Sell anytime</li></ul>
+<h3 class="page-mod-heading left-heading-align">Bottom Line Growth</h3>
+<p>Conversion-focused development is at the heart of our design team. By creating a seamless user experience on your website, we easily convert visitors into customers.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Convert visitors into customers</li><li class="fifty-fifty-content-mod-block-ul-li">User experience design</li><li class="fifty-fifty-content-mod-block-ul-li">Promote sales</li></ul>
+<h3 class="page-mod-heading left-heading-align">Ecommerce SEO</h3>
+<p>SEO-friendly design helps your products be found when people are searching. Fluid site organization combined with effective <a href="https://www.mainstreethost.com/ecommerce-seo-services/">eCommerce SEO</a> delivers more qualified visitors while helping you rank for key phrases.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">SEO-friendly carts</li><li class="fifty-fifty-content-mod-block-ul-li">Product optimization</li><li class="fifty-fifty-content-mod-block-ul-li">Optimized eCommerce</li></ul>
+<h3 class="page-mod-heading left-heading-align">Responsive</h3>
+<p>Websites created to look stunning on every device. With the rise of mobile shopping, your site will look great and function flawlessly on all devices, from desktop, to tablet, to phone.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Looks great on every device</li><li class="fifty-fifty-content-mod-block-ul-li">Mobile shopping</li><li class="fifty-fifty-content-mod-block-ul-li">Modern responsive design</li></ul>
+<h3 class="page-mod-heading left-heading-align">Analyze &amp; Improve</h3>
+<p>With Google Analytics and eCommerce tracking we can uncover opportunities to optimize your site and accelerate growth for your online store.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Google Analytics</li><li class="fifty-fifty-content-mod-block-ul-li">Ecommerce analytics tracking</li><li class="fifty-fifty-content-mod-block-ul-li">Accelerate growth</li></ul>
+<h3 class="page-mod-heading left-heading-align">Update with Ease</h3>
+<p>Easily manage your eCommerce store with a user-friendly content management system (CMS). Quickly adjust pricing, add products and make adjustments to your site with ease.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">User friendly management</li><li class="fifty-fifty-content-mod-block-ul-li">Easily update your products</li><li class="fifty-fifty-content-mod-block-ul-li">Make changes on the fly</li></ul>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading">Experienced Ecommerce</h2>
+<p>If you wanted to build a new store for your business, would you call a building contractor or mechanic? Of course you need a contractor, and when it comes to building anything, experience matters. That’s exactly what we offer with your eCommerce development. With over two decades of web experience, we’re almost as old as Google itself, which means we not only have seen nearly everything evolve, but we’ve also worked with almost every platform and evolution.</p>
+<p>By working with our team, we can take your site from concept to completion augmented with marketing and more. Building a business is hard—we know, we’ve done it for over 25 years—so let us put our skills to work for you.</p>
+<p>Have you decided to take your products or services online to reach a larger audience? We can deliver a site that will adapt and grow with your business. </p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Securely Process Transactions</h3>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Globally Expand Your Business</h3>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Showcase Your Products</h3>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Payment &amp; Shipping Integration</h3>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #7. Do not repeat the prompt.

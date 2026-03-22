@@ -1,0 +1,223 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #6 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 6
+ORIGINAL_TITLE: Make a Statement.
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Chat With Our Design Team</h2>
+<h2 class="page-mod-heading center-heading-align">Web Design Services</h2>
+<p>Web Design with your customer in mind. Modern web design is more involved than creating an attractive website. Consideration of user experience, search engine optimization, ease of use, and technical details are just a few elements that are involved in developing a website that is designed to perform in today’s competitive marketplace.</p>
+<p>Our web design &amp; development team has established a host of effective services to facilitate the growth of your business. These include WordPress websites and eCommerce solutions focused on usability and responsive design, creative branding solutions that inject personality into your business, and custom programming for ideas that you need help bringing to fruition.</p>
+<p>Whether you’re in need of a simple WordPress website to get your business online, or a more complicated eCommerce website, our web development team will help bring your vision to life.</p>
+<h3 class="page-mod-heading left-heading-align">WordPress Development</h3>
+<p>The easy-to-use, search engine friendly, flexible development platform is currently used on over 35% of all websites. WordPress provides a user friendly content management system (CMS), that allows you to easily make changes on the fly.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Easy to edit</li><li class="fifty-fifty-content-mod-block-ul-li">Search engine friendly</li><li class="fifty-fifty-content-mod-block-ul-li">Highly customizable</li><li class="fifty-fifty-content-mod-block-ul-li">Most popular CMS in the world</li></ul>
+<h3 class="page-mod-heading left-heading-align">Responsive Web Design</h3>
+<p>With over 50% of all web traffic coming from a mobile device, creating a mobile-friendly website is no longer an option—it’s a necessity. It all starts with responsive web design.</p>
+<p>Responsive web design allows your website to adapt to and provide an optimal experience on any device it’s being viewed from. This means that your website will look great and function flawlessly for a user on a desktop computer, laptop, tablet, or smartphone.</p>
+<p>Every website developed by Mainstreethost utilizes responsive web design, adapting perfectly to each device users are accessing it from.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Mobile-friendly</li><li class="fifty-fifty-content-mod-block-ul-li">Design for every device</li><li class="fifty-fifty-content-mod-block-ul-li">Positive UX</li><li class="fifty-fifty-content-mod-block-ul-li">Helps SEO </li></ul>
+<h3 class="page-mod-heading left-heading-align">WooCommerce = eCommerce</h3>
+<p>A flexible eCommerce platform, providing seamless integration with your WordPress website. WooCommerce gives you the ability to sell online, 24/7 with a delightful customer experience you won’t find anywhere else.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Powers over 30% of all online stores</li><li class="fifty-fifty-content-mod-block-ul-li">Built on WordPress</li><li class="fifty-fifty-content-mod-block-ul-li">Easy store management </li><li class="fifty-fifty-content-mod-block-ul-li">Ecommerce optimization</li></ul>
+<h3 class="page-mod-heading left-heading-align">Graphic Design</h3>
+<p>Your brand brought to life. Our professional graphic designers have the creative capabilities to take your company’s personality and translate it to visual design.</p>
+<p>With careful consideration of color schemes, typography, and essential design principles, our team will work with you every step of the way toward the creation of impressive and affordable graphics that you’ll be proud to have representing your brand.</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">Logo design</li><li class="fifty-fifty-content-mod-block-ul-li">Infographics</li><li class="fifty-fifty-content-mod-block-ul-li">Business card design</li><li class="fifty-fifty-content-mod-block-ul-li">Ebook creation</li></ul>
+<h3 class="page-mod-heading left-heading-align">Website Hosting</h3>
+<p>Our managed hosting services offer a flexible, low-cost web hosting solution tailored for your business. As your provider, we’ll take care of all daily hosting operations: software updates, server management, email hosting, and support—our team has you covered.</p>
+<p>Whether you’re a large eCommerce shop, or a small local business, our managed hosting provides security and expertise, while giving you the confidence of knowing that your website is being professionally managed. And by consistently monitoring our systems and software, we can ensure the safety of your website and the security of your data:</p>
+<ul class="fifty-fifty-content-mod-block-ul one-column"><li class="fifty-fifty-content-mod-block-ul-li">99% uptime</li><li class="fifty-fifty-content-mod-block-ul-li">Daily backups</li><li class="fifty-fifty-content-mod-block-ul-li">Safeguarded data center</li><li class="fifty-fifty-content-mod-block-ul-li">Shared &amp; dedicated server solutions</li></ul>
+<h2 class="h4 page-mod-heading">Turn Your Vision into Reality</h2>
+<h2 class="page-mod-heading">SEO Backed Web Design</h2>
+<p>Search engine optimization is what helps users find your site—web design is what keeps them there. These two critical digital marketing elements combine to create a strong platform for your online business to grow and find success.</p>
+<p>That’s why SEO is built into every site we create. Our team offers strategic web design backed by modern SEO techniques—when we develop a new website, our search engine optimization efforts work to help your website be discovered.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Website Architecture </h3>
+<p>An easy-to-navigate, logical page structure helps your users, and the search engines find what they are looking for.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Modern Coding</h3>
+<p>Our web design &amp; development team utilizes up-to-date coding practices with clean HTML5 and CSS3.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Optimized Speed</h3>
+<p>Fast load times = happy customers. Google has made it clear that they prefer websites that respond quickly.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Mobile-Friendly </h3>
+<p>All of our websites are developed to look and perform beautifully on every device your users are viewing it from.</p>
+<h2 class="h3 page-mod-heading">91.50% Increase in Organic Traffic</h2>
+<h2 class="page-mod-heading">Web Design &amp; Development Process</h2>
+<p>Building a website is an exciting project—one that takes great minds and great vision to accomplish. That’s why our process begins with you, the one who knows their business best and has had a vision for it from the start. </p>
+<p>Our design and development team becomes your team as we work together to create a website that encourages growth and strengthens your online presence.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">1.</span> Your Goals</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Your website is unique which is why we take the time to understand the goals your website is intended to accomplish. We learn about your needs, brand and company identity, and then determine the best course of action for online success.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">2.</span> Creating a Plan</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>After our initial meeting, we’ll construct an outline of your website development project. This will help determine what we’ll need from you, the project milestones we’ve established and our deadlines we put in place in order to achieve your goals.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">3.</span> Wireframes &amp; Mockups</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Our team will design a draft of your website so you can begin to see your vision come to life. We design with your customer in mind, creating specific elements that will appeal to your target audience and facilitate growth for your business.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">4.</span> Web Development</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>After the design work is complete and you approve a final mockup, we send it off to our development team to turn your vision into reality. Our skilled developers utilize the latest coding practices as they begin to build your website.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">5.</span> Quality Assurance</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Before we launch your new site, we will take the time to comb through and ensure optimal performance once live. Our team double-checks all of the technical details that could prohibit a website's success and addresses any issues that may be discovered.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">6.</span> Website Launch</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>With quality and performance in check, we officially have the green light to launch. Through a seamless process, our team will set your new website live for the world to see! We will continue to monitor your site post-launch to ensure all is working as it should be.</p>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Ilana Welsmark</span><span class="testi-mod-quotee-title">Owner</span><span class="testi-mod-quotee-comp"><span>,</span> Ooh La La Home Staging</span>
+					</p>
+<h2 class="page-mod-heading">Marketing to Support Your Web Design</h2>
+<p>In order to compete in today’s market, a strong website that supports your business online is a great place to start. But to actually succeed, takes so much more.</p>
+<p>Fortunately, we aren’t just designers and developers here—we are writers, strategists, techs and creatives, all working towards the same end goal: our client’s success. As a full-service digital marketing agency, we are able to build a website tailored for your needs and then continue our work in marketing your site to facilitate growth and success for your business.</p>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">SEO Services</h3>
+<p>If you're looking to command your market online, you need a comprehensive SEO strategy that delivers results.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Target the right traffic</li><li class="multi-col-mod-block-ul-li">Rank higher in search</li><li class="multi-col-mod-block-ul-li">Strengthen your website</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Copywriting</h3>
+<p>Amplify your brand and control the conversation with a strategic content marketing strategy designed for sustained growth.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Build authority</li><li class="multi-col-mod-block-ul-li">Increase credibility</li><li class="multi-col-mod-block-ul-li">Provide value to customers</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Pay-Per-Click</h3>
+<p>PPC management is all about delivering the right ad to your future customers at the exact moment they are searching.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Immediate impact</li><li class="multi-col-mod-block-ul-li">Increase exposure</li><li class="multi-col-mod-block-ul-li">Targeted advertising</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align large-title-size">Social Media</h3>
+<p>Expand your reach and build a following while engaging with your audience through the power of social media marketing.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Boost visibility</li><li class="multi-col-mod-block-ul-li">Engage your audience</li><li class="multi-col-mod-block-ul-li">Cross-platform growth</li></ul>
+<h2 class="h3 page-mod-heading">35% of All Websites are Powered by WordPress</h2>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Results-Driven Website Solutions</h2>
+<p>Your website is a lot of things. It’s a powerful tool for your online presence; it’s a first impression made with a new visitor; it’s an opportunity to prove your value and stand out from the rest.</p>
+<p>That’s why it’s so important that you invest in the right team to bring your vision to fruition.</p>
+<p>With Mainstreethost, web design is made simple. Our experienced team utilizes strategic website solutions backed by modern SEO techniques to create a strong online platform for your business.</p>
+<p>Drive leads, gain conversions and grow your business with web design services that deliver results.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #6. Do not repeat the prompt.

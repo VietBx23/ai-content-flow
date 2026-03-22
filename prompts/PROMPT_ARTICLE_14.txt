@@ -1,0 +1,176 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #14 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 14
+ORIGINAL_TITLE: Let's Go Shopping
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Get a FREE One-on-One Consultation</h2>
+<h2 class="page-mod-heading content-mod-heading ">Google Shopping Experts</h2>
+<p>The ease of comparison shopping is one of the many advantages of the online marketplace, and with Google Shopping, it’s even easier. One of the draws of Google Shopping for consumers is the ability to search for products by price or by features. By having your products listed, you can have your items available for customers to choose from as they research and buy.</p>
+<p>With big-name shopping sites like Amazon often ranking at the top of search results, it can be difficult to increase your online sales through SEO alone. Google Shopping and related Product Listing Ads (PLAs) are two of the best ways to get your products into search results.</p>
+<p>Of course, to be found, you first need to be listed, and that’s where our PPC management team comes in. Our Google marketing experts have a wealth of experience listing products with Google Shopping and creating PLAs for businesses, helping get unique items like yours found – and bought – successfully.</p>
+<h2 class="page-mod-heading left-heading-align">Google Partner</h2>
+<p>The Mainstreethost team was chosen as a Google Partner. We know how to launch and refine successful campaigns, and our knowledgeable PPC experts can help you with your PLA or Google Shopping efforts.</p>
+<p>Continued success with Google Shopping Ads requires product feed optimization combined with an in-depth understanding of Ads and your competitors.</p>
+<h2 class="h3 page-mod-heading">Did You Know?</h2>
+<h2 class="page-mod-heading">Grow Your Business</h2>
+<p>Google Shopping is a Pay-Per-Click advertising opportunity that is as profitable for sellers as it is for the shoppers themselves. Not only are consumers able to easily compare product details as they search, but you, the seller, are able to promote your products and their advantages.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Promote your inventory</h3>
+<p>Shopping ads expand your product impressions and the number of potential customers exponentially!</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Increase targeted traffic</h3>
+<p>By driving targeted traffic, Google Shopping ads typically experience a higher clickthrough rate (CTR) than traditional text ads.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Reach more leads</h3>
+<p>With images and product details included right within your ad, consumers are better able to tell if your item fits their need. </p>
+<h2 class="page-mod-heading">Google Shopping Ad Process</h2>
+<p>When you work with us, though, you’ve got no reason to worry. We’ll make sure that your product is managed from start to finish, beginning with product submission and ad creation, on through the bidding process, reporting and more. If you’re working with our SEO team, too, we’ll also be able to see how your campaigns work at bringing buyers back to your site to learn more, a great way to gauge not only the short-term success of a purchase, but the long-term impact of a returning customer.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">1.</span> Set Your Goals</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Our team of Pay-Per-Click specialists will work with you to determine your Shopping feed goals. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">2.</span> Opportunity Assessment</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>After our initial consultation, we will perform product and industry based assessments to gain further insights on the products you sell and how competitive your industry is within Google Shopping. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">3.</span> Shopping Feed Setup</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Depending on your shopping cart’s specifications and configurations, there are a few different ways to set up your Google Shopping feed. Our team will work with you to gather product data and submit it to Google in the best possible format.</p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">4.</span> Analysis &amp; Management</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Once your Shopping feed has been submitted to and approved by Google, your products will begin to appear within consumers’ search results. To ensure that your products are performing to the best of their abilities, regular analysis and maintenance is done by our PPC management team. Adjustments are regularly made to product attributes and bidding strategy for Shopping feed success. </p>
+<h3 class="process-mod-step-title"><span class="process-mod-step-number-and-text"><span class="process-mod-step-number">5.</span> Review &amp; Report</span><span class="fa fa-caret-down process-mod-step-caret" aria-hidden="true"></span></h3>
+<p>Monthly reporting provides you an opportunity to see the successes of your campaigns, as well as gain insights on product performance and growth opportunities. </p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #14. Do not repeat the prompt.

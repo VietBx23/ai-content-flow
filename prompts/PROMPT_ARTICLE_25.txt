@@ -1,0 +1,319 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #25 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 25
+ORIGINAL_TITLE: 2025 Social Media Image Dimensions [Cheat Sheet]
+ORIGINAL_HTML: 
+<p>Social media platforms are <em>always</em> being updated, which means they’re frequently changing their profile and cover photo dimensions, layouts, and requirements for uploaded images. It can be tough to keep track of it all. We understand you’re busy; you can’t spend all your time sweeping the Internet for information that’s bound to change again tomorrow.</p>
+<p>However, high-quality and creative imagery is imperative to social media marketing success, so it’s important to know the proper dimensions for each network you use.</p>
+<p><a href="https://offers.mainstreethost.com/conquer-small-business-social-media" target="_blank" rel="noopener noreferrer">Download our free eBook here to learn how to&nbsp;win over your audience on social media.</a></p>
+<p>That’s why we decided to gather the information for you and keep it in one continuously updated place for your convenience. We also sprinkled in some social media image best practices. Pretty handy, huh?</p>
+<p>We thought so, too.</p>
+<h2>Social Networks</h2>
+<p>For easy access to the information you’re looking for, click on one of the following to jump to that section:</p>
+<ul>
+<li><a href="#Facebook">Facebook</a></li>
+<li><a href="#Instagram">Instagram</a></li>
+<li><a href="#Twitter">X (Twitter)</a></li>
+<li><a href="#TweetDeck">X Pro (TweetDeck)</a></li>
+<li><a href="#GoogleMyBusiness">Google Business Profile</a></li>
+<li><a href="#Pinterest">Pinterest</a></li>
+<li><a href="#LinkedIn">LinkedIn</a></li>
+<li><a href="#YouTube">YouTube</a></li>
+<li><a href="#Snapchat">Snapchat</a></li>
+<li><a href="#Tumblr">Tumblr</a></li>
+</ul>
+<p><!--Facebook Start--></p>
+<h2 id="Facebook">Facebook Image Sizes</h2>
+<p>Featuring high-quality imagery on Facebook shows your audience that your business is legitimate, reputable, and pays attention to the details (no matter how small).</p>
+<p>Facebook wants to provide a positive user experience on their platform—that’s why getting your image sizes just right will help your brand stand out and look its best in the Feed.</p>
+<p><img fetchpriority="high" decoding="async" class="aligncenter size-full wp-image-15585" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20820%201276'%3E%3C/svg%3E" alt="" width="820" height="1276" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook-768x1195.jpg 768w" data-lazy-sizes="(max-width: 820px) 100vw, 820px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook.jpg"><noscript><img fetchpriority="high" decoding="async" class="aligncenter size-full wp-image-15585" src="https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook.jpg" alt="" width="820" height="1276" srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/facebook-768x1195.jpg 768w" sizes="(max-width: 820px) 100vw, 820px" /></noscript></p>
+<h3>Facebook Profile and Cover Photo Dimensions</h3>
+<p>Most businesses use this space for their logo rather than a person’s photo. However, if your business is run by you and only you, using a photo of yourself might not be a bad idea. The best size for your Facebook profile photo is 320 x 320px—and remember, it’ll display as a circle on your page.</p>
+<p>As for your cover photo, you’ll want to use this space to expand on your brand messaging or promote a new product, service, or event. What you decide to do with this space is vital to the success of your page because it will be the first thing a visitor sees when clicking through.</p>
+<p>Facebook states that your cover photo will be <a href="https://www.facebook.com/help/125379114252045" target="_blank" rel="noopener">left aligned with a 16:9 aspect ratio</a>. Through our experience however, we found that your Facebook cover photo should be 850 x 315px (170:63 aspect ratio) to make the best first impression. Seriously, we tested it. This is the exact image size that doesn’t need adjusting after uploading to Facebook, which makes it easier to plan your design!</p>
+<h3>Facebook Shared Image (Timeline &amp; News Feed) Dimensions</h3>
+<p>These images appear both on your timeline and in most of your followers’ News Feeds. With the decline of Facebook’s organic reach, try asking your fans to like or share your photos to gain visibility without a significant financial investment. Or consider paying a small fee to boost your posts to ensure that your audience sees it in their Feed.</p>
+<p>We found that a Facebook shared image size of 1200 x 630px works best!</p>
+<h3>Facebook Shared Link Photo Dimensions</h3>
+<p>If you’re sharing a link to your business’ Facebook Page, there are a few more elements to consider and formats to choose from. When you paste a link into your status, depending on the size of the images on the web page, you’ll be prompted to include a carousel of up to 10 images. You also have the option of sharing the link <em>without </em>using the image—which can come in handy if you’d rather upload a new image to share with the link instead.</p>
+<p>However, the most effective method to ensure your image is exactly right when sharing a URL, is by using the <a href="https://developers.facebook.com/docs/sharing/webmasters/images/" target="_blank" rel="noopener">Open Graph meta-tag</a>.</p>
+<p>The recommended size for Facebook shared link images is 1200 x 630px, and that will get you the best display every time!</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Sharing images and links from other sources allows you to post relevant content to your page when you don’t have time to create your own. It’s also a great way to share content contributed by your audience or other businesses and keep promotions to a minimum.</span></p>
+<h3>Facebook Stories</h3>
+<p>And right at the top of the newsfeed sits your Facebook Stories. These updates stick around for only 24 hours and won’t be shared to your timeline or the main news feed. You can create your stories on the fly, but wouldn’t it be so much easier if you had the image or video (accurately sized of course) ready to go live? We think so, too.<!-- notionvc: 37afb33c-bd41-4a77-987c-fc8263594f70 --></p>
+<p><a href="https://www.facebook.com/business/ads/stories-ad-format" target="_blank" rel="noopener">Over 500 million people regularly use stories</a>, so to make sure yours always looks its best, your photo or video should be 1080 x 1920px.<!-- notionvc: de81aa43-3872-46a0-8eae-37ab2d0147c2 --></p>
+<h3>All Facebook Image Dimensions</h3>
+<p><!--Instagram Start--></p>
+<h2 id="Instagram">Instagram Image Sizes</h2>
+<p>Instagram is all about visuals, which should make the importance of high-quality images blatantly obvious for this social network.</p>
+<p><img decoding="async" class="aligncenter size-full wp-image-13661" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20820%20426'%3E%3C/svg%3E" alt="" width="820" height="426" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet-768x399.jpg 768w" data-lazy-sizes="(max-width: 820px) 100vw, 820px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet.jpg"><noscript><img decoding="async" class="aligncenter size-full wp-image-13661" src="https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet.jpg" alt="" width="820" height="426" srcset="https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2021/02/instagram-cheatsheet-768x399.jpg 768w" sizes="(max-width: 820px) 100vw, 820px" /></noscript></p>
+<h3>Instagram Profile Photo Size</h3>
+<p>As with some other platforms, the profile photo is a circle that shows up next to all of your posts and at the top left of your profile page. For businesses, it’s a great idea to use your logo here so all of your photos are associated with your brand.</p>
+<p>Instagram stores all profile photos at 320 x 320px, so we highly recommend uploading an image that size or larger!</p>
+<h3>Instagram Shared Photo Size</h3>
+<p class="p1">Now when you go to post on Instagram, you have a few more options available to you than in the past.</p>
+<p>The recommended size for your Instagram photo is 1080 x 1080px. This size will ensure your post looks good in the Feed, as well as on your profile grid.</p>
+<p>Speaking of the grid, photos are displayed on your profile grid with a size of 1012 x 1350px and an aspect ratio of 3:4.</p>
+<p class="p1"><span style="font-weight: 400;">You have the ability to upload both portrait-oriented and landscape-oriented </span>photos and videos, as well as a carousel of up to 20 photos per post.</p>
+<p>And the platform only continues to become more flexible with its posts; though a 1.91:1 aspect ratio is recommended for landscape photos, Instagram will allow you to go as far as a 16:9 ratio if necessary.</p>
+<p>Just remember, to keep images looking sharp across all devices with high-resolution displays, Instagram strives to upload your images at the best quality resolution it can (up to a <a href="https://help.instagram.com/1631821640426723?ref=related" target="_blank" rel="noopener noreferrer">1080-pixel width</a>). So, if you upload an image with a resolution lower than 320px, Instagram will enlarge it to 320px. Similarly, if your image has a resolution higher than 1080px, Instagram will size it down to 1080px.<!-- notionvc: b43f22f6-c8f4-49fc-b4ab-941c236f0b70 --></p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Instagram is a great place to show your company culture, what happens “behind the scenes” of your business, the process of creating your products, customers using your products, etc.</span></p>
+<h3>Instagram Stories</h3>
+<p>Instagram stories are an excellent way to engage with your audience, offering features like polls, interactive countdowns, and Q&amp;As. The ideal image size for an Instagram story is 1080 x 1920px—these dimensions will ensure that your story takes up the whole screen providing a clean, aesthetically pleasing experience for your followers. Keep in mind, Instagram won’t resize story images, so the closest you can get to that size (or an aspect ratio of 9:16), the better.<!-- notionvc: ea8a9a68-2411-4399-89e5-60ec9c2504d1 --></p>
+<h3>All Instagram Image Dimensions</h3>
+<p><!--Twitter Start--></p>
+<h2 id="Twitter">X (Twitter) Image Sizes</h2>
+<p>Known for its real-time social buzz, X (formerly known as Twitter) is also an extremely popular customer service and experience tool for businesses.</p>
+<p><img decoding="async" class="aligncenter size-full wp-image-15586" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20821%20805'%3E%3C/svg%3E" alt="" width="821" height="805" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x.jpg 821w, https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x-768x753.jpg 768w" data-lazy-sizes="(max-width: 821px) 100vw, 821px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x.jpg"><noscript><img decoding="async" class="aligncenter size-full wp-image-15586" src="https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x.jpg" alt="" width="821" height="805" srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x.jpg 821w, https://www.mainstreethost.com/wp-content/uploads/2024/03/twitter-x-768x753.jpg 768w" sizes="(max-width: 821px) 100vw, 821px" /></noscript></p>
+<h3>X (Twitter) Profile and Cover Photo Dimensions</h3>
+<p>Your profile photo will be visible of course on your profile, in your timeline, as well as when your brand name is searched on X. Most businesses use their profile photo as a place for their logo because it is seen practically everywhere: when you Post, when others Repost your Post, when their Repost gets Reposted, and so on.</p>
+<p>The recommended dimensions for your X profile photo are 400 x 400px.</p>
+<p>Your cover photo, however, is only seen when a user clicks to your profile—but that doesn’t mean it’s not important! It’s a large photo across the top of your profile, so you want it to be high-quality and represent your brand.</p>
+<p>It’s recommended that you upload your X cover photo at 1500 x 500 pixels, but because the cover photo is responsive, yours may end up looking larger or smaller depending on the size of your browser or screen.</p>
+<p>To be safe, we suggest keeping all important content and design elements of your cover photo within the safe zone. 😊</p>
+<p>And when you’re creating your cover photo, don’t forget to account for your profile photo in the bottom left corner!</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Cover photos are a great place to describe what your brand does, display a new product, or use as free advertising space.</span></p>
+<h3>X (Twitter) Timeline Photo Size</h3>
+<p>While X has a limit of 280 characters (for now…), X Premium subscribers can post up to 25,000 characters. But don’t worry, you can always use visuals to assist in representing your brand and enhancing your shared content.</p>
+<p>Attaching a photo to your Post used to <a href="https://support.twitter.com/articles/78124" target="_blank" rel="noopener noreferrer">take away 23 characters</a> (because it needed the URL to link to the photo), but now, links and media attachments (e.g. photos, GIFs, videos, and polls) are no longer counted in the Post character limit.</p>
+<p>And it’s a good thing too because <a href="https://www.mainstreethost.com/blog/science-behind-tweet/" target="_blank" rel="noopener noreferrer">Posts with images</a> are over a third more likely to be Reposted than those with only text.</p>
+<p>You can include up to four images per post. When you’re uploading a timeline photo, we suggest dimensions of 1280 x 720px for the perfect landscape presentation. Additionally, you’ll want to aim for 720 x 1280px for vertical images, and 720 x 720px for square images. For GIFs, 1280 x 1080px works best.</p>
+<h3>All X (Twitter) Image Dimensions</h3>
+<p><!--TweetDeck Start--></p>
+<h2 id="TweetDeck">X Pro (TweetDeck) Image Sizes</h2>
+<p>TweetDeck is now X Pro, which is included as a feature in the upper tiers of a (paid) X Premium account. To get access to X Pro, users must upgrade to either an X Premium account, which costs $84 annually, or an X Premium+ account, which costs $229 annually.</p>
+<p>You still can’t make separate images for X (Twitter) and X Pro since X Pro is not a separate social network, so everything you post on one site will show up on the other (there’s no way around it).</p>
+<p>However, you still want to take into consideration the way that your X images appear on X Pro because the dimensions do vary in size a bit.</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Some of your header image design will be covered by your profile photo and bio in X Pro. So if you have important text or imagery that you’d prefer be seen at all times, be careful about centering those elements.</span></p>
+<p><em><strong>PLEASE NOTE:</strong> Any images you upload to X will appear on X Pro, so you cannot have two different image sizes. However, be sure to keep the below dimensions in mind when creating X images to ensure that they render well across both platforms.</em></p>
+<p><!--GMB Start--></p>
+<h2 id="GoogleMyBusiness">Google Business Profile Image Sizes</h2>
+<p>Engage with your customers and keep a fresh presence on Google with eye-catching imagery that will help you stand out in both the search results and on Maps.</p>
+<p><img decoding="async" class="aligncenter size-full wp-image-15589" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20821%20771'%3E%3C/svg%3E" alt="" width="821" height="771" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/google.jpg 821w, https://www.mainstreethost.com/wp-content/uploads/2024/03/google-768x721.jpg 768w" data-lazy-sizes="(max-width: 821px) 100vw, 821px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2024/03/google.jpg"><noscript><img decoding="async" class="aligncenter size-full wp-image-15589" src="https://www.mainstreethost.com/wp-content/uploads/2024/03/google.jpg" alt="" width="821" height="771" srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/google.jpg 821w, https://www.mainstreethost.com/wp-content/uploads/2024/03/google-768x721.jpg 768w" sizes="(max-width: 821px) 100vw, 821px" /></noscript></p>
+<h3>Google Business Profile Logo and Cover Photo Dimensions</h3>
+<p>Consistency is key with Google Business Profile (GBP), formerly Google My Business (GMB)—ensuring that your brand is easily recognizable right from the search results page.</p>
+<p>With a strong GBP profile photo that represents your company (most commonly, it will be your logo!) and a cover photo to show some personality, you’ll make a great first impression when your business is searched for.</p>
+<p>Google recommends that your GBP profile photo should be 720 x 720px and your GBP cover photo should be 1024 x 576px.</p>
+<p><span class="pro-tip"><strong>Pro Tip: </strong>Your cover photo is shown when a user is searching in Google Maps. Within your GBP account, you can choose what image you would prefer to display here, however keep in mind, it does not guarantee that it’ll be the first image to populate for your business.</span></p>
+<h3>Google Business Profile Posts Dimensions</h3>
+<p>GBP posts allow you to push events, updates, blog posts, offers and company news directly to the Google search results page. &nbsp;Posts offer a unique and visual way to attract the interest of people searching for your brand. These posts only stay active for a week, so be sure to update them frequently.</p>
+<p>You can start posting from directly within the Google Business Profile interface. Be sure to use captivating images and attention-grabbing headlines to stand out. Your Google post size should be 1200 x 900px or an aspect ratio of 4:3.</p>
+<h3>All Google Business Profile Image Dimensions</h3>
+<p><!--Pinterest Start--></p>
+<h2 id="Pinterest">Pinterest Image Sizes</h2>
+<p class="p1">Pinterest <span class="s1">is a valuable search tool in itself; <a href="https://business.pinterest.com/en-us/audience/" target="_blank" rel="noopener">80% of weekly users</a> have discovered a new business, product or service on the platform, and <a href="https://ads.pinterest.com/" target="_blank" rel="noopener">83% have made purchases</a> based solely on a brand’s Pinterest content.</span></p>
+<p><img decoding="async" class="aligncenter size-full wp-image-15588" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20820%20620'%3E%3C/svg%3E" alt="" width="820" height="620" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest-768x581.jpg 768w" data-lazy-sizes="(max-width: 820px) 100vw, 820px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest.jpg"><noscript><img decoding="async" class="aligncenter size-full wp-image-15588" src="https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest.jpg" alt="" width="820" height="620" srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/pinterest-768x581.jpg 768w" sizes="(max-width: 820px) 100vw, 820px" /></noscript></p>
+<h3>Pinterest Profile Photo Size</h3>
+<p>Your Pinterest profile photo should be 280 x 280px which makes it an easy aspect ratio of 1:1. Remember, your profile photo is uploaded as a square, but will display as a circle at the top of your profile.</p>
+<p>For those with Pinterest business accounts, you also have the option of <a href="https://help.pinterest.com/en/business/article/personalize-your-profile" target="_blank" rel="noopener">adding a cover photo</a> to your profile! We recommend your Pinterest cover photo size be at least 800 x 450px with a 16:9 aspect ratio.</p>
+<p>If you opt not to include a cover photo, that’s okay too! Your profile will look just the same as it always has, no empty spaces or missing images.</p>
+<h3>Pin Image Size</h3>
+<p>With Pinterest’s layout being more portrait-oriented, vertically designed pins tend to perform better. When deciding on size, create a pin that caters to what you want to visually represent; larger pins do not necessarily mean you’ll attract more attention.</p>
+<p>We recommend a size of 1000 x 1500px for your standard Pinterest pins, and 1000 x 2100px for giraffe pins. For square pins, the recommended size is 1000 x 1000px. And if you’re posting a story on Pinterest, the recommended size is 1080 x 1920px.</p>
+<p>If you’re creating a collections pin, you’ll want your hero image to have either a 1:1 or 2:3 aspect ratio, with the recommended sizes for each being 1000 x 1000px or 1000 x 1500px, respectively. To look best in the feed, each secondary image should have a 1:1 ratio.</p>
+<h3>Pinterest Board Display</h3>
+<p>The first thing you see when you visit someone’s Pinterest profile is their collection of boards. Name your boards appropriately and we recommend including a relevant, 222 x 150px cover photo for each of them. You don’t want empty boards (or no boards at all), but you don’t want a plethora of boards with no purpose, either.</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Ensure that your first two or three boards are directly related to your industry or audience. You don’t want visitors to leave your profile because they don’t understand what your business does or can’t quickly find the information they’re searching for.</span></p>
+<p>Also, <a href="https://piktochart.com/blog/infographics-pinterest/" target="_blank" rel="noopener noreferrer">infographics</a> tend to do really well on Pinterest.</p>
+<h3>All Pinterest Image Dimensions</h3>
+<p><!--LinkedIn Start--></p>
+<h2 id="LinkedIn">LinkedIn Image Sizes</h2>
+<p>LinkedIn is primarily for networking with other professionals, but it’s also a resource for businesses to connect with other businesses, prospective employees, and industry leaders. You can choose between a personal profile and business page (both with free or paid options).</p>
+<p><img decoding="async" class="aligncenter size-full wp-image-15587" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20820%201172'%3E%3C/svg%3E" alt="" width="820" height="1172" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin-768x1098.jpg 768w" data-lazy-sizes="(max-width: 820px) 100vw, 820px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin.jpg"><noscript><img decoding="async" class="aligncenter size-full wp-image-15587" src="https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin.jpg" alt="" width="820" height="1172" srcset="https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2024/03/linkedin-768x1098.jpg 768w" sizes="(max-width: 820px) 100vw, 820px" /></noscript></p>
+<h3>LinkedIn Personal Profile and Background Photo Size</h3>
+<p>You should have a respectable, professional photo of yourself for your personal LinkedIn profile. This way, you always know you’re making a good first impression with new connections! Your LinkedIn personal profile photo will look its best at 400 x 400px.</p>
+<p>On LinkedIn, the background photo replaces the “cover photo” at the top of your profile page. As an oblong shape, it can be difficult to find imagery that fits the space well—that’s where creating your own visuals comes in handy. The recommended size for your LinkedIn background photo is 1584 x 396px.</p>
+<h3>LinkedIn Company Logo Size</h3>
+<p>The standard logo for a business account is a small square at the top of the profile page that is displayed next to your company’s name.</p>
+<p>The square logo is what people see when they search for your company on LinkedIn, go to your profile, or see your posts in their news feed. Just like for your personal page, we suggest a LinkedIn company logo size of 400 x 400px.</p>
+<h3>LinkedIn Company Cover Photo Image Size</h3>
+<p>The cover image on a business page stretches across your profile above your logo and company name. The recommended size for your LInkedIn company cover image is 1128 x 191px.</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Use a photo of your employees or your business’ building as a banner photo—and avoid random stock photos. For background photos, it’s usually best to choose something subtle that doesn’t distract too much from the content on your profile.</span></p>
+<h3>LinkedIn Timeline Image Sizes</h3>
+<p><span style="font-weight: 400;">Sharing images on LinkedIn is a great way to gain attention and spread brand awareness.</span></p>
+<p><span style="font-weight: 400;">For single images shared, LinkedIn recommends photos have anywhere from a 3:1 to 4:5 aspect ratio, with a width of 1080px.</span></p>
+<p><span style="font-weight: 400;">When it comes to sharing a link from your website, or any other third-party link however, the image will be pulled from the URL.&nbsp;</span></p>
+<p><span style="font-weight: 400;">Now, that image </span><i><span style="font-weight: 400;">used to</span></i><span style="font-weight: 400;"> post full-width with the link on your page, but </span><a href="https://www.linkedin.com/help/lms/answer/a1689427?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BIFlm%2BYViSs2eoO8q70Hhhg%3D%3D" target="_blank" rel="noopener"><span style="font-weight: 400;">LinkedIn made some changes in 2024</span></a><span style="font-weight: 400;">—if you create an organic post with a third-party link, the image will show as a small thumbnail, displaying at a mere 128 x 72 px on desktop. But, if you create a Sponsored Content ad from your post, it will show as it used to as a full-width, eye-catching image that you can’t miss while scrolling.</span></p>
+<p><span style="font-weight: 400;">This is LinkedIn trying to keep people on the platform as much as they can, but it has definitely made it a bit more difficult for businesses trying to share their own content from their websites.</span></p>
+<p>For business accounts, <span style="font-weight: 400;">you’ll also have access to a “Life” tab, which is a great space to show off your company culture and lifestyle. For sharing images in your Life tab, you’ll want your main image to be 1128 x 376px. For company photos, we recommend a size of 900 x 600px, and for custom module images, 502 x 282px works best.</span></p>
+<h3>All LinkedIn Image Dimensions</h3>
+<p><!--YouTube Start--></p>
+<h2 id="YouTube">YouTube Image Sizes</h2>
+<p>YouTube is a video-sharing social network that is accessed by users on the largest variety of devices, including tablets, phones, desktops, and televisions, so it’s important to have imagery that displays correctly across devices.</p>
+<p><img decoding="async" class="lazy aligncenter size-full wp-image-8861" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20820%20796'%3E%3C/svg%3E" alt="" width="820" height="796" data-lazy-srcset="https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet-768x746.jpg 768w" data-lazy-sizes="(max-width: 820px) 100vw, 820px" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet.jpg"><noscript><img decoding="async" class="lazy aligncenter size-full wp-image-8861" src="https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet.jpg" alt="" width="820" height="796" srcset="https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet.jpg 820w, https://www.mainstreethost.com/wp-content/uploads/2019/01/youtube-cheat-sheet-768x746.jpg 768w" sizes="(max-width: 820px) 100vw, 820px" /></noscript></p>
+<h3>YouTube Channel Icon and Channel Art</h3>
+<p>A small profile photo overlays the top left corner of your YouTube page. As important as profile and cover photos are to representing your brand, on YouTube, many users will most likely see one of your videos before they view your channel page. This makes having striking images even more important so that users associate the videos with your brand and are familiar with you when they do reach your page.</p>
+<p>The recommended size for YouTube channel icons is 800 x 800px, and your channel art should be 2560 x 1440px.</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> You only upload one image for your YouTube channel art, but it will display differently across different devices. When you upload an image, you can crop it to fit the desktop layout (see the GIF below for a demonstration) – but make sure the important elements are right in the center to ensure they aren’t cropped out on smaller screens.</span><img decoding="async" class="lazy aligncenter size-full wp-image-4945" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20752%20356'%3E%3C/svg%3E" alt="" width="752" height="356" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2017/09/2017-social-media-image-size-cheat-sheet-14.jpg"><noscript><img decoding="async" class="lazy aligncenter size-full wp-image-4945" src="https://www.mainstreethost.com/wp-content/uploads/2017/09/2017-social-media-image-size-cheat-sheet-14.jpg" alt="" width="752" height="356" /></noscript></p>
+<p><img decoding="async" class="lazy aligncenter size-full wp-image-4946" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20594%20480'%3E%3C/svg%3E" alt="" width="594" height="480" data-lazy-src="https://www.mainstreethost.com/wp-content/uploads/2017/09/2017-social-media-image-size-cheat-sheet-15.gif"><noscript><img decoding="async" class="lazy aligncenter size-full wp-image-4946" src="https://www.mainstreethost.com/wp-content/uploads/2017/09/2017-social-media-image-size-cheat-sheet-15.gif" alt="" width="594" height="480" /></noscript></p>
+<h3>YouTube Video Uploads</h3>
+<p>Our recommended video upload size is 1280 x 720px, which is based off of a 720p HD display. For more information on other displays and sizes, <a href="https://support.google.com/youtube/answer/6375112?hl=en&amp;co=GENIE.Platform%3DDesktop#:~:text=Recommended%20resolution%20%26%20aspect%20ratios">check out this YouTube Help article</a>!</p>
+<h3>All YouTube Image Dimensions</h3>
+<p><!--Snapchat Start--></p>
+<h2 id="Snapchat">Snapchat Image Sizes</h2>
+<p>With over 443 million daily active users (and the average user opening the app <a href="https://forbusiness.snapchat.com/advertising/targeting" target="_blank" rel="noopener">more than 40 times a day</a>), Snapchat provides businesses with a visual way to connect with their audience. Through the use of lenses, filters and ads, Snapchat is a source for engaging, unique content.</p>
+<p>If you plan on running ads on Snapchat, keep in mind that the recommended size for Snapchat image and video ads is 1080 x 1920px. <!-- notionvc: 97cdab4a-678c-4694-9d83-8a81c10b50e7 --></p>
+<p>And as of February 2023, Snapchat no longer supports Geofilter ads. Instead, users can create Sponsored Lenses or Story Ads.</p>
+<p>Story Ads are a series of 1-10 vertical image or video ads that appear between content, or as a branded icon on Snapchat’s “Discover” section. Image Story Ads have a suggested resolution of 360 x 600px, and video Story Ads have a suggested resolution of 1080 x 1920 px.</p>
+<p>Sponsored Lenses, on the other hand, offer an interactive AR (augmented reality) experience. While Lenses don’t have size requirements like Story Ads, they do have a <a href="https://businesshelp.snapchat.com/s/article/lens-specs?language=en_US" target="_blank" rel="noopener">few guidelines to follow</a>. You can find out more about each option, system requirements, and <a href="https://businesshelp.snapchat.com/s/article/lens-create-ads?language=en_US" target="_blank" rel="noopener">how to get started here</a>.</p>
+<p><!-- notionvc: 848f67fa-3e37-4b6b-90bb-3bfb9c6c2469 --></p>
+<p>Below are the updated image sizes required to run successful Snapchat advertising campaigns.</p>
+<h3>All Snapchat Image Dimensions</h3>
+<p><!--Tumblr Start--></p>
+<h2 id="Tumblr">Tumblr Image Sizes</h2>
+<p>Tumblr is a blogging and social platform where users share thoughts, quotes, music, articles, GIFs, videos, images—basically anything. Images are (of course) an important aspect of this social network, but text-based content is associated with Tumblr as well.</p>
+<h3>Tumblr Avatar (Profile Photo)</h3>
+<p>Your Tumblr avatar will show up as a small square next to your posts in your followers’ main feeds and is embedded with your username in posts that users come across while perusing Tumblr.</p>
+<p>The recommended size for Tumblr profile photos is 128 x 128px.</p>
+<h3>Tumblr Header Image</h3>
+<p>For profile headers, your photo should be 2048 x 1152 px. Headers and avatars can appear on both mobile and desktop. Mobile blog appearance will always contain a user’s avatar and header photo and is seen on the Tumblr mobile app, search pages in the app, profile previews, and via the web address www.tumblr.com/YourAccount.</p>
+<p>You can customize your blog (including the option to display your header) using a custom theme. Your theme will be seen when people access your blog on a desktop or mobile web browser at YourAccount.tumblr.com. By default, custom themes don’t automatically transfer to mobile display. However, If your theme is responsive, you can turn off the “use default mobile theme” setting to display your custom theme on mobile.</p>
+<p><!-- notionvc: bfe9000c-6e51-473e-831c-acc21518fe9f -->Your avatar may also not be featured on your theme but will show up as your Tumblr’s favicon on browser tabs.</p>
+<h3>Tumblr Image Post</h3>
+<p class="p1">Now that your avatar is taken care of, it’s time to look to your posts. With eye-catching imagery, your post will have a greater chance of standing out and maybe even get some reblogs!</p>
+<p class="p1">And it doesn’t just have to be one photo—choose up to 10 images to display per post when using the mobile app, or up to 30 images per post on desktop. Don’t worry, Tumblr made it super easy to <span class="s1">create a photoset</span>.</p>
+<p>Just remember, the recommended size for shared image posts on Tumblr is 540 x 810px!</p>
+<p><span class="pro-tip"><strong>Pro Tip:</strong> Consider placing your business’ logo directly on the photos you upload to increase brand visibility and recognition.</span></p>
+<h3>All Tumblr Image Dimensions</h3>
+<p class="single-tags"><span class="tags-title">Topics In This Post:</span> <a href="https://www.mainstreethost.com/blog/tag/design/" rel="tag">Design</a></p>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #25. Do not repeat the prompt.

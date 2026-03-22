@@ -1,0 +1,208 @@
+
+### ROLE: SENIOR SEO & GEO CONTENT ARCHITECT
+### FRAMEWORKS: 
+---
+name: seo-content-writer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "write SEO content", "create a blog post", "write an article", "content writing for SEO", "draft optimized content", "write a how-to guide", "create a product description", "write a landing page", "SEO copywriting", "draft content targeting [keyword]", or "write 2000-word article about [topic]". Creates keyword-optimized content using a 12-step workflow: CORE-EEAT pre-write checklist, keyword integration, title optimization (5 formula options), meta description, H1/H2/H3 hierarchy, featured snippet targeting, internal/external linking, and readability enhancement. Produces full drafts with embedded SEO elements, title variants, meta description, FAQ section with schema, and a self-scored CORE-EEAT checklist. For AI-citation optimization, see geo-content-optimizer. For updating existing content, see content-refresher.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "medium"
+  tags:
+    - seo
+    - content-writing
+    - blog-writing
+    - seo-copywriting
+    - content-creation
+    - featured-snippet-optimization
+    - how-to-guide
+  triggers:
+    - "write SEO content"
+    - "create blog post"
+    - "write an article"
+    - "content writing"
+    - "draft optimized content"
+    - "write for SEO"
+    - "blog writing"
+    - "write me an article"
+    - "create a blog post about"
+    - "help me write SEO content"
+    - "draft content for"
+---
+
+# SEO Content Writer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>Browse all 20 skills</summary>
+
+**Research** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**Build** · **seo-content-writer** · [geo-content-optimizer](../geo-content-optimizer/) · [meta-tags-optimizer](../meta-tags-optimizer/) · [schema-markup-generator](../schema-markup-generator/)
+
+**Optimize** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**Monitor** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**Cross-cutting** · [content-quality-auditor](../../cross-cutti 
+---
+name: geo-content-optimizer
+version: "3.0.0"
+description: 'This skill should be used when the user asks to "optimize for AI", "get cited by ChatGPT", "appear in AI answers", "GEO optimization", "generative engine optimization", "Google AI Overview optimization", "get mentioned by Perplexity AI", "appear in Gemini answers", "AI does not mention my brand", "make content AI-quotable", or "increase AI citation frequency". Optimizes content to increase citation frequency across AI systems: ChatGPT (Browse), Claude, Perplexity AI, Google AI Overviews, and Google Gemini. Adds quotable statements, structured Q&A, precise statistics with sources, expert attribution, and FAQ schema. Uses CORE-EEAT GEO-First items (C02, C09, O03, R01–R05, E01) as optimization targets. Produces a GEO score, rewritten content sections, and a citation-optimization checklist. For SEO-focused writing, see seo-content-writer. For entity and brand AI presence, see entity-optimizer.'
+license: Apache-2.0
+compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
+metadata:
+  author: aaron-he-zhu
+  version: "3.0.0"
+  geo-relevance: "high"
+  tags:
+    - geo
+    - ai-citations
+    - chatgpt
+    - perplexity-ai
+    - google-ai-overview
+    - gemini
+    - llm-citations
+    - generative-engine-optimization
+    - ai-overview-optimization
+    - quotable-content
+  triggers:
+    - "optimize for AI"
+    - "get cited by ChatGPT"
+    - "AI optimization"
+    - "appear in AI answers"
+    - "GEO optimization"
+    - "AI-friendly content"
+    - "LLM citations"
+    - "get cited by AI"
+    - "show up in ChatGPT answers"
+    - "AI doesn't mention my brand"
+    - "make content AI-quotable"
+---
+
+# GEO Content Optimizer
+
+> **[SEO & GEO Skills Library](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 skills for SEO + GEO · Install all: `npx sk
+# CORE-EEAT Content Benchmark — Skills Reference
+
+> Based on [CORE-EEAT Content Benchmark](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) **v3.0**
+>
+> This file is a reference adaptation for the SEO & GEO Skills Library. For the full benchmark with detailed examples, see the source repository.
+>
+> **Version sync**: When the source spec updates, check: item count references in README (currently "80 items"), skill validation checkpoints, and Sections 2, 3, 7 below.
+
+**8 dimensions × 10 items = 80 evaluation criteria** for optimizing content visibility across AI engines (GEO) and search engines (SEO).
+
+---
+
+## 1. Framework Overview
+
+### Two-System Architecture
+
+| System | Focus | Dimensions | Items | Boundary |
+|--------|-------|------------|-------|----------|
+| CORE | GEO (AI Engine Optimization) | C, O, R, E | 40 | Content body |
+| EEAT | SEO (Search Engine Optimization) | Exp, Ept, A, T | 40 | Author / Organization / Site |
+
+**MECE Boundary Rule:** CORE evaluates the content body itself. EEAT evaluates the source — author, organization, and site credibility. There is no overlap.
+
+### 8 Dimensions
+
+| Abbr | Full Name | Core Question |
+|------|-----------|---------------|
+| C | Contextual Clarity | Does the content clearly answer the user's intent? |
+| O | Organization | Is the content structured for both humans and machines? |
+| R | Referenceability | Can AI and readers verify and cite the claims? |
+| E | Exclusivity | Does the content offer something unavailable elsewhere? |
+| Exp | Experience | Does the author demonstrate real-world experience? |
+| Ept | Expertise | Does the author demonstrate professional expertise? |
+| A | Authority | Is the author/org recognized as an authority? |
+| T | Trust | Does the site meet trust and safety standards? |
+
+### Priority Tags
+
+- **GEO-First** 🎯 = Critical for AI engine citation
+- **SEO-First** 🔍 = Critical for traditional search ranking
+- **Dual** ⚡ = Important for both
+
+### MISSION:
+REWRITE Article #5 for 'GLOBAL SUCCESS' agency (Ho Chi Minh City).
+Professional English, B2B Tone, HTML Format.
+
+### SOURCE DATA:
+
+[[ARTICLE_SOURCE_START]]
+ID: 5
+ORIGINAL_TITLE: Affordable SEO Packages
+ORIGINAL_HTML: 
+<h2 class="h4 page-mod-heading">Is Your Website Keeping Up?</h2>
+<h2 class="page-mod-heading content-mod-heading ">Growth Driven SEO Plans</h2>
+<p>SEO is the foundation for any digital marketing plan. It establishes trust, builds domain authority and sets the stage for successful digital marketing strategies. But, SEO is a process, not an immediate solution. It takes time to build and execute a proper SEO strategy that delivers results. Providing value, establishing trust and building domain authority are key components when increasing your search engine rankings. Get your business started on the right track with our affordable SEO packages.</p>
+<h2 class="page-mod-heading">SEO Packages</h2>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<ul class="pricing-mod-table-list cf">
+						
+														
+															
+						</ul>
+<p class="testi-mod-credits">
+						<span class="testi-mod-quotee">Steve Hoffacker</span><span class="testi-mod-quotee-title">CAPS, CEAC, SHSS</span><span class="testi-mod-quotee-comp"><span>,</span> Steve Hoffacker LLC</span>
+					</p>
+<h2 class="page-mod-heading content-mod-heading center-title-align">Mainstreethost SEO</h2>
+<p>You know you need an SEO plan for your website, but how do you choose the right SEO package for your business? When looking for an SEO agency, you have countless options, which can be rather overwhelming. So, what sets our agency apart from our competitors? Knowledge, experience and skill.</p>
+<p>Following industry best practices, our highly trained SEO team will optimize your website for the right keywords that improve ROI for your business. We dig deep into your website to find performance issues that may be holding your site back and we never take shortcuts that may jeopardize your website.</p>
+<p>We believe in providing effective SEO packages for our customers, generating tangible results for your business.</p>
+<h2 class="page-mod-heading">Which Strategy is Right for You?</h2>
+<p>With over 25+ years of SEO experience, we know what it takes to grow your business through search engine optimization. So, if you’re trying digital marketing for the first time, or looking to boost your established website’s performance, our specialists can provide the tools, experience and knowledge you need to accelerate your business.</p>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Local SEO</h3>
+<p>A complete local SEO plan that drives traffic and delivers results.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Local search optimization</li><li class="multi-col-mod-block-ul-li">Google Business Profile</li><li class="multi-col-mod-block-ul-li">Citation setup and optimization</li><li class="multi-col-mod-block-ul-li">Localized content creation</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Technical SEO</h3>
+<p>Technical SEO packages that scale digital marketing success.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">SEO audits</li><li class="multi-col-mod-block-ul-li">Speed optimization</li><li class="multi-col-mod-block-ul-li">Schema markup</li><li class="multi-col-mod-block-ul-li">Penalty recovery</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Analytics</h3>
+<p>From basic to advanced analytics plans, we cover your need for data.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Google Analytics</li><li class="multi-col-mod-block-ul-li">Google Tag Manager</li><li class="multi-col-mod-block-ul-li">User behavior data</li><li class="multi-col-mod-block-ul-li">Reporting and insights</li></ul>
+<h3 class="multi-col-mod-block-title center-title-align med-title-size">Ecommerce SEO</h3>
+<p>Ecommerce SEO plans designed to get clicks and drive online sales.</p>
+<ul class="multi-col-mod-block-ul"><li class="multi-col-mod-block-ul-li">Product optimization</li><li class="multi-col-mod-block-ul-li">Site architecture</li><li class="multi-col-mod-block-ul-li">Enhanced eCommerce analytics</li><li class="multi-col-mod-block-ul-li">Brand awareness</li></ul>
+<h2 class="page-mod-heading left-heading-align">An Expert SEO Team</h2>
+<p>We began our journey in 1999 as an SEO agency that has now evolved into an affordable full-service digital marketing agency. Our mission is quite simple: making digital marketing simple, flexible and affordable for every business. With two locations—Buffalo, NY and Las Vegas, NV—our team lives and breathes digital marketing, and are constantly working to evolve our skill set.</p>
+<p>Our team operates by learning, educating, innovating, creating and above all, delivering results. If we can do it for our own business, we can do it for yours, too. Our ranks include jocks and nerds, artists, writers, innovators and imagineers, all working together toward the same end goal: our clients’ success.</p>
+<h2 class="page-mod-heading ">Frequently Asked Questions</h2>
+<h3 class="faq-mod-question" itemprop="name">How do I get on page one of Google for a specific keyword?</h3>
+<p class="faq-mod-answer" itemprop="text">There’s no magical formula for ranking on the first page, but Google heavily favors websites with quality content developed around relevant keywords. Simply placing a keyword as many times as possible within your content will hurt your rankings.</p>
+<h3 class="faq-mod-question" itemprop="name">How long does it take to start seeing results with SEO?</h3>
+<p class="faq-mod-answer" itemprop="text">There’s no set timetable for when you’ll start to see rankings improve. Some businesses see progress within a few months, but many others need a year or more to recover from a Google penalty or clean up their content and backlinks.</p>
+<h3 class="faq-mod-question" itemprop="name">I'm ranking well, so why am I not getting business from my site?</h3>
+<p class="faq-mod-answer" itemprop="text">There are several factors to consider here. Every website has specific needs and converting visitors into customers can be tricky. It’s best to start with a website audit and user experience review to diagnose your site's conversion restrictions.</p>
+<h3 class="faq-mod-question" itemprop="name">How do I reach and attract a local audience to my website?</h3>
+<p class="faq-mod-answer" itemprop="text">By setting up a Google Business Profile account, formerly Google My Business, and building a presence on local listings websites (e.g. Yelp, TripAdvisor, etc.), users will be presented with your location and contact information when they make a geographic-based search.</p>
+<h3 class="faq-mod-question" itemprop="name">I have lots of links to my website. Why am I not ranking well?</h3>
+<p class="faq-mod-answer" itemprop="text">Google considers the quality of your backlinks, not the number. You want to obtain links from authoritative websites in your industry to indicate that you’re a knowledgeable and reliable company to do business with.</p>
+<h3 class="faq-mod-question" itemprop="name">My rankings have dropped. What happened?</h3>
+<p class="faq-mod-answer" itemprop="text">Search rankings change all the time, but if you’ve seen a significant drop, it could be due to increased competition under specific search terms, Google penalties, a poor mobile user experience, bad backlinks, or low-quality content.</p>
+<h2 id="inner-rocket-contact-cta-heading">You have a vision.<br>We have a team to get you there.</h2>
+[[ARTICLE_SOURCE_END]]
+
+
+### OUTPUT INSTRUCTION:
+Output ONLY the rewritten HTML for Article #5. Do not repeat the prompt.
